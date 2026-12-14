@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful sailboat floating on gentle ocean waves">
+  <g id="color-regions">
+    <rect id="boat-sky" data-region-id="boat-sky" class="color-region" x="24" y="24" width="752" height="545" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="boat-sun" data-region-id="boat-sun" class="color-region" cx="142" cy="132" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="boat-water" data-region-id="boat-water" class="color-region" d="M24 560 Q140 520 260 560 T520 560 T776 560 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="boat-sail-left" data-region-id="boat-sail-left" class="color-region" points="385,150 385,455 180,455" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="boat-sail-right" data-region-id="boat-sail-right" class="color-region" points="420,180 615,455 420,455" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="boat-flag" data-region-id="boat-flag" class="color-region" points="400,115 488,142 400,168" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="boat-hull" data-region-id="boat-hull" class="color-region" d="M145 480 H655 L585 600 H215 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="boat-port-1" data-region-id="boat-port-1" class="color-region" cx="300" cy="540" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="boat-port-2" data-region-id="boat-port-2" class="color-region" cx="400" cy="540" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="boat-port-3" data-region-id="boat-port-3" class="color-region" cx="500" cy="540" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M400 110 V480" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M95 660 Q175 630 255 660 T415 660 T575 660 T710 660" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

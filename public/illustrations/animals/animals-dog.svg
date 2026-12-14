@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly cartoon puppy sitting beside a dog bone and bowl">
+  <g id="color-regions">
+    <rect id="dog-sky" data-region-id="dog-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dog-yard" data-region-id="dog-yard" class="color-region" d="M24 545 Q400 500 776 545 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dog-tail" data-region-id="dog-tail" class="color-region" d="M520 490 C595 455 628 380 592 340 C568 318 538 340 546 376 C552 406 530 436 495 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="dog-body" data-region-id="dog-body" class="color-region" cx="400" cy="495" rx="132" ry="145" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dog-belly-patch" data-region-id="dog-belly-patch" class="color-region" cx="400" cy="515" rx="72" ry="92" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dog-left-leg" data-region-id="dog-left-leg" class="color-region" x="300" y="555" width="62" height="118" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dog-right-leg" data-region-id="dog-right-leg" class="color-region" x="438" y="555" width="62" height="118" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dog-left-ear" data-region-id="dog-left-ear" class="color-region" d="M278 215 C200 225 170 315 196 385 C214 430 268 418 282 365 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dog-right-ear" data-region-id="dog-right-ear" class="color-region" d="M522 215 C600 225 630 315 604 385 C586 430 532 418 518 365 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="dog-head" data-region-id="dog-head" class="color-region" cx="400" cy="265" r="126" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dog-eye-spot" data-region-id="dog-eye-spot" class="color-region" cx="346" cy="250" rx="44" ry="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dog-snout" data-region-id="dog-snout" class="color-region" cx="400" cy="315" rx="64" ry="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dog-collar" data-region-id="dog-collar" class="color-region" x="310" y="378" width="180" height="34" rx="15" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dog-bone" data-region-id="dog-bone" class="color-region" d="M105 632 C85 612 60 638 80 658 C60 678 85 704 105 684 L205 684 C225 704 250 678 230 658 C250 638 225 612 205 632 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="346" cy="250" r="12" fill="#222222" /><circle cx="342.4" cy="246.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="454" cy="250" r="12" fill="#222222" /><circle cx="450.4" cy="246.4" r="3.84" fill="#FFFFFF" />
+    <ellipse cx="400" cy="296" rx="22" ry="15" fill="#222222" />
+    <path d="M400 311 V330 M372 332 Q400 356 428 332" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M388 344 Q400 374 412 344" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful little green-style alien waving from a flying saucer">
+  <g id="color-regions">
+    <rect id="alien-space" data-region-id="alien-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="alien-beam" data-region-id="alien-beam" class="color-region" d="M285 525 H515 L615 745 H185 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="alien-dome" data-region-id="alien-dome" class="color-region" d="M235 425 C235 225 565 225 565 425 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="alien-ant-left" data-region-id="alien-ant-left" class="color-region" cx="332" cy="255" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="alien-ant-right" data-region-id="alien-ant-right" class="color-region" cx="468" cy="255" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="alien-head" data-region-id="alien-head" class="color-region" cx="400" cy="355" rx="92" ry="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="alien-saucer" data-region-id="alien-saucer" class="color-region" cx="400" cy="458" rx="285" ry="86" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="alien-light-1" data-region-id="alien-light-1" class="color-region" cx="215" cy="462" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="alien-light-2" data-region-id="alien-light-2" class="color-region" cx="335" cy="492" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="alien-light-3" data-region-id="alien-light-3" class="color-region" cx="465" cy="492" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="alien-light-4" data-region-id="alien-light-4" class="color-region" cx="585" cy="462" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="alien-star" data-region-id="alien-star" class="color-region" points="145,102 158,132 191,135 166,157 173,189 145,172 117,189 124,157 99,135 132,132" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M352 295 L338 278 M448 295 L462 278" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="365" cy="345" r="12" fill="#222222" /><circle cx="361.4" cy="341.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="435" cy="345" r="12" fill="#222222" /><circle cx="431.4" cy="341.4" r="3.84" fill="#FFFFFF" />
+    <path d="M368 385 Q400 408 432 385" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

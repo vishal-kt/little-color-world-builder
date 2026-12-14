@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly plump farm hen sitting near a little egg">
+  <g id="color-regions">
+    <rect id="hen-sky" data-region-id="hen-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="hen-ground" data-region-id="hen-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="hen-comb" data-region-id="hen-comb" class="color-region" d="M248 212 C232 155 282 145 295 185 C312 142 362 158 345 215 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="hen-tail" data-region-id="hen-tail" class="color-region" d="M535 375 C605 315 668 345 645 420 C678 442 652 505 588 505 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="hen-body" data-region-id="hen-body" class="color-region" cx="415" cy="472" rx="182" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="hen-head" data-region-id="hen-head" class="color-region" cx="292" cy="285" r="86" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="hen-beak" data-region-id="hen-beak" class="color-region" points="212,280 148,308 215,328" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="hen-wattle" data-region-id="hen-wattle" class="color-region" cx="218" cy="345" rx="22" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="hen-wing" data-region-id="hen-wing" class="color-region" cx="425" cy="478" rx="108" ry="72" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="hen-egg" data-region-id="hen-egg" class="color-region" cx="628" cy="635" rx="48" ry="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="268" cy="272" r="12" fill="#222222" /><circle cx="264.4" cy="268.4" r="3.84" fill="#FFFFFF" />
+    <path d="M368 605 V675 M368 675 L335 692 M368 675 L398 692" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M462 605 V675 M462 675 L430 692 M462 675 L495 692" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

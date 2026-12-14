@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon octopus waving its curly arms underwater">
+  <g id="color-regions">
+    <rect id="octo-water" data-region-id="octo-water" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="octo-arm-1" data-region-id="octo-arm-1" class="color-region" d="M275 420 C175 420 112 370 118 312 C124 275 168 278 168 315 C168 355 218 375 285 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="octo-arm-2" data-region-id="octo-arm-2" class="color-region" d="M268 470 C158 485 95 552 125 612 C145 648 192 630 185 595 C175 552 225 520 295 505 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="octo-arm-3" data-region-id="octo-arm-3" class="color-region" d="M325 512 C285 600 242 668 282 708 C312 732 348 702 338 668 C328 632 355 572 375 518 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="octo-arm-4" data-region-id="octo-arm-4" class="color-region" d="M475 512 C515 600 558 668 518 708 C488 732 452 702 462 668 C472 632 445 572 425 518 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="octo-arm-5" data-region-id="octo-arm-5" class="color-region" d="M532 470 C642 485 705 552 675 612 C655 648 608 630 615 595 C625 552 575 520 505 505 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="octo-arm-6" data-region-id="octo-arm-6" class="color-region" d="M525 420 C625 420 688 370 682 312 C676 275 632 278 632 315 C632 355 582 375 515 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="octo-head" data-region-id="octo-head" class="color-region" cx="400" cy="325" r="162" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="octo-spot-1" data-region-id="octo-spot-1" class="color-region" cx="318" cy="225" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="octo-spot-2" data-region-id="octo-spot-2" class="color-region" cx="475" cy="232" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="octo-bubble-1" data-region-id="octo-bubble-1" class="color-region" cx="155" cy="165" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="octo-bubble-2" data-region-id="octo-bubble-2" class="color-region" cx="655" cy="155" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="345" cy="345" r="15" fill="#222222" /><circle cx="340.5" cy="340.5" r="4.8" fill="#FFFFFF" />
+    <circle cx="455" cy="345" r="15" fill="#222222" /><circle cx="450.5" cy="340.5" r="4.8" fill="#FFFFFF" />
+    <path d="M355 405 Q400 442 445 405" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

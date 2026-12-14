@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Three cheerful curved cartoon bananas joined at the stem">
+  <g id="color-regions">
+    <rect id="ban-bg" data-region-id="ban-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="ban-stem" data-region-id="ban-stem" class="color-region" x="525" y="115" width="76" height="82" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 563 156)" />
+    <path id="ban-top" data-region-id="ban-top" class="color-region" d="M535 178 C425 225 265 245 145 215 C115 268 185 365 345 365 C465 365 555 295 578 215 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ban-mid" data-region-id="ban-mid" class="color-region" d="M565 205 C495 345 345 435 155 445 C145 525 255 595 415 545 C545 505 625 365 615 225 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ban-bot" data-region-id="ban-bot" class="color-region" d="M595 225 C615 415 515 585 325 655 C365 718 525 712 635 575 C705 485 695 325 625 215 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="365" cy="445" r="12" fill="#222222" /><circle cx="361.4" cy="441.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="442" cy="425" r="12" fill="#222222" /><circle cx="438.4" cy="421.4" r="3.84" fill="#FFFFFF" />
+    <path d="M385 482 Q425 498 458 468" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

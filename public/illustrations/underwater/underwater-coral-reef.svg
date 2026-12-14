@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A colorful underwater coral reef with sea plants, clam shell, and tiny fish">
+  <g id="color-regions">
+    <rect id="reef-water" data-region-id="reef-water" class="color-region" x="24" y="24" width="752" height="575" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="reef-sand" data-region-id="reef-sand" class="color-region" d="M24 585 Q400 540 776 585 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="reef-coral-left" data-region-id="reef-coral-left" class="color-region" d="M125 620 C95 520 75 430 112 375 C145 375 152 435 162 475 C172 405 215 355 245 385 C265 425 225 498 228 538 C258 492 302 475 308 515 C312 558 265 595 255 625 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="reef-coral-right" data-region-id="reef-coral-right" class="color-region" d="M545 625 C515 535 505 425 548 392 C582 395 588 455 595 492 C608 408 655 362 685 395 C705 438 665 512 668 552 C698 518 732 528 725 572 C718 602 682 622 662 628 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="reef-clam" data-region-id="reef-clam" class="color-region" d="M302 635 C302 525 498 525 498 635 L462 695 H338 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="reef-pearl" data-region-id="reef-pearl" class="color-region" cx="400" cy="622" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="reef-fish-body" data-region-id="reef-fish-body" class="color-region" cx="392" cy="248" rx="86" ry="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="reef-fish-tail" data-region-id="reef-fish-tail" class="color-region" points="308,248 242,198 242,298" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="reef-bubble-1" data-region-id="reef-bubble-1" class="color-region" cx="535" cy="155" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="reef-bubble-2" data-region-id="reef-bubble-2" class="color-region" cx="585" cy="215" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="442" cy="236" r="10" fill="#222222" /><circle cx="439" cy="233" r="3.2" fill="#FFFFFF" />
+    <path d="M438 266 Q458 278 474 262" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M352 572 L372 625 M400 558 V588 M448 572 L428 625" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

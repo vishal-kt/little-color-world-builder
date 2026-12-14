@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A busy farm tractor pulling a hay wagon across sunny crop hills">
+  <g id="color-regions">
+    <rect id="tfield-sky" data-region-id="tfield-sky" class="color-region" x="24" y="24" width="752" height="520" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tfield-sun" data-region-id="tfield-sun" class="color-region" cx="665" cy="120" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tfield-hill-back" data-region-id="tfield-hill-back" class="color-region" d="M24 505 Q220 420 440 495 T776 475 V585 H24 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="tfield-hill-front" data-region-id="tfield-hill-front" class="color-region" d="M24 565 Q400 530 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="tfield-wagon" data-region-id="tfield-wagon" class="color-region" x="92" y="442" width="232" height="128" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tfield-hay" data-region-id="tfield-hay" class="color-region" d="M105 442 C125 362 292 362 312 442 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="tfield-wagon-wheel" data-region-id="tfield-wagon-wheel" class="color-region" cx="208" cy="575" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="tfield-cab" data-region-id="tfield-cab" class="color-region" x="415" y="325" width="125" height="148" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="tfield-hood" data-region-id="tfield-hood" class="color-region" x="540" y="392" width="145" height="125" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tfield-wheel-back" data-region-id="tfield-wheel-back" class="color-region" cx="465" cy="545" r="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tfield-wheel-front" data-region-id="tfield-wheel-front" class="color-region" cx="638" cy="572" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M324 532 H410" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="208" cy="575" r="18" fill="#222222" />
+    <circle cx="465" cy="545" r="24" fill="#222222" />
+    <circle cx="638" cy="572" r="16" fill="#222222" />
+    <path d="M120 675 Q260 650 400 675 T680 675" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

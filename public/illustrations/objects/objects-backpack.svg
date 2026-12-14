@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cute preschool backpack with a front pocket, side pouches, and star badge">
+  <g id="color-regions">
+    <rect id="pack-bg" data-region-id="pack-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="pack-handle" data-region-id="pack-handle" class="color-region" d="M335 165 C335 88 465 88 465 165 L432 165 C432 122 368 122 368 165 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="pack-side-left" data-region-id="pack-side-left" class="color-region" x="135" y="425" width="68" height="195" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pack-side-right" data-region-id="pack-side-right" class="color-region" x="597" y="425" width="68" height="195" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="pack-main" data-region-id="pack-main" class="color-region" d="M195 335 C195 195 275 155 400 155 C525 155 605 195 605 335 V665 Q605 705 565 705 H235 Q195 705 195 665 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="pack-flap" data-region-id="pack-flap" class="color-region" d="M195 335 C195 195 275 155 400 155 C525 155 605 195 605 335 C525 375 275 375 195 335 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="pack-pocket" data-region-id="pack-pocket" class="color-region" x="255" y="435" width="290" height="215" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="pack-star-badge" data-region-id="pack-star-badge" class="color-region" points="400,212 415,247 453,251 425,276 433,313 400,294 367,313 375,276 347,251 385,247" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M255 485 H545" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="400" cy="485" r="14" fill="#222222" />
+  </g>
+</svg>

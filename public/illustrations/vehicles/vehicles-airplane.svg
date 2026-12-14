@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon airplane flying through fluffy clouds">
+  <g id="color-regions">
+    <rect id="plane-sky" data-region-id="plane-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="plane-cloud-1" data-region-id="plane-cloud-1" class="color-region" d="M105 200 C80 200 62 182 62 160 C62 140 78 124 98 122 C108 98 134 82 162 82 C194 82 220 104 226 132 C244 136 258 150 258 168 C258 186 244 200 226 200 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="plane-cloud-2" data-region-id="plane-cloud-2" class="color-region" d="M535 675 C510 675 492 658 492 636 C492 616 508 600 528 598 C538 574 564 558 592 558 C624 558 650 580 656 608 C674 612 688 626 688 644 C688 662 674 675 656 675 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="plane-tail-fin" data-region-id="plane-tail-fin" class="color-region" points="135,360 110,235 245,355" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="plane-top-wing" data-region-id="plane-top-wing" class="color-region" points="355,345 455,180 532,195 470,350" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="plane-bottom-wing" data-region-id="plane-bottom-wing" class="color-region" points="355,465 455,630 532,615 470,460" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="plane-body" data-region-id="plane-body" class="color-region" d="M115 398 C115 352 245 340 520 345 C625 348 705 375 705 408 C705 445 625 472 520 472 C245 475 115 448 115 398 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="plane-cockpit" data-region-id="plane-cockpit" class="color-region" d="M545 355 C605 355 650 374 662 402 H545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="plane-win-1" data-region-id="plane-win-1" class="color-region" cx="310" cy="405" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="plane-win-2" data-region-id="plane-win-2" class="color-region" cx="392" cy="405" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="plane-win-3" data-region-id="plane-win-3" class="color-region" cx="474" cy="405" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M52 385 H95 M42 415 H88 M58 442 H98" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

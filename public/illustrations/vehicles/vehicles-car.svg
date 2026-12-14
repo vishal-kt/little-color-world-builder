@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon car driving along a sunny road">
+  <g id="color-regions">
+    <rect id="car-sky" data-region-id="car-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-sun" data-region-id="car-sun" class="color-region" cx="665" cy="125" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="car-road" data-region-id="car-road" class="color-region" x="24" y="560" width="752" height="216" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="car-roof" data-region-id="car-roof" class="color-region" d="M225 400 C255 275 515 275 560 400 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="car-window-left" data-region-id="car-window-left" class="color-region" d="M255 390 C278 308 368 302 382 302 V390 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="car-window-right" data-region-id="car-window-right" class="color-region" d="M408 302 C455 302 512 315 532 390 H408 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="car-body" data-region-id="car-body" class="color-region" x="120" y="395" width="560" height="152" rx="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-headlight" data-region-id="car-headlight" class="color-region" cx="652" cy="452" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-wheel-left" data-region-id="car-wheel-left" class="color-region" cx="245" cy="555" r="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-hub-left" data-region-id="car-hub-left" class="color-region" cx="245" cy="555" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-wheel-right" data-region-id="car-wheel-right" class="color-region" cx="555" cy="555" r="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="car-hub-right" data-region-id="car-hub-right" class="color-region" cx="555" cy="555" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M90 668 H210 M310 668 H460 M560 668 H700" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M392 425 V518" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M420 458 H452" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

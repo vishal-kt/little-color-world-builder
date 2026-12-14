@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling cartoon turtle with a patterned shell walking on grass">
+  <g id="color-regions">
+    <rect id="turtle-sky" data-region-id="turtle-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="turtle-ground" data-region-id="turtle-ground" class="color-region" d="M24 555 Q400 515 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="turtle-sun" data-region-id="turtle-sun" class="color-region" cx="135" cy="130" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="turtle-head" data-region-id="turtle-head" class="color-region" cx="630" cy="415" rx="84" ry="70" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="turtle-front-leg" data-region-id="turtle-front-leg" class="color-region" x="468" y="525" width="68" height="110" rx="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="turtle-back-leg" data-region-id="turtle-back-leg" class="color-region" x="238" y="525" width="68" height="110" rx="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="turtle-shell-base" data-region-id="turtle-shell-base" class="color-region" d="M180 510 C180 310 560 310 560 510 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="turtle-shell-center" data-region-id="turtle-shell-center" class="color-region" points="310,385 430,385 462,450 420,505 320,505 278,450" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="turtle-shell-left" data-region-id="turtle-shell-left" class="color-region" points="200,498 258,405 278,450 310,505" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="turtle-shell-right" data-region-id="turtle-shell-right" class="color-region" points="540,498 482,405 462,450 430,505" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="turtle-shell-rim" data-region-id="turtle-shell-rim" class="color-region" x="164" y="500" width="412" height="42" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="654" cy="400" r="11" fill="#222222" /><circle cx="650.7" cy="396.7" r="3.52" fill="#FFFFFF" />
+    <path d="M615 442 Q650 466 684 440" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M166 490 L132 518 L170 524" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

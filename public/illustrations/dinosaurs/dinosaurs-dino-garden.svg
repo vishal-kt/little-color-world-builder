@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful dinosaur smelling big flowers under a rainbow in a garden">
+  <g id="color-regions">
+    <rect id="dgard-sky" data-region-id="dgard-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dgard-rainbow-outer" data-region-id="dgard-rainbow-outer" class="color-region" d="M95 520 A305 305 0 0 1 705 520 L655 520 A255 255 0 0 0 145 520 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dgard-rainbow-inner" data-region-id="dgard-rainbow-inner" class="color-region" d="M145 520 A255 255 0 0 1 655 520 L605 520 A205 205 0 0 0 195 520 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dgard-grass" data-region-id="dgard-grass" class="color-region" d="M24 555 Q400 515 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="dgard-leg-1" data-region-id="dgard-leg-1" class="color-region" x="235" y="530" width="56" height="132" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dgard-leg-2" data-region-id="dgard-leg-2" class="color-region" x="350" y="530" width="56" height="132" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dgard-body" data-region-id="dgard-body" class="color-region" cx="318" cy="478" rx="125" ry="96" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="dgard-head" data-region-id="dgard-head" class="color-region" cx="432" cy="368" r="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="dgard-flower-1" data-region-id="dgard-flower-1" class="color-region" cx="625" cy="468" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="dgard-flower-2" data-region-id="dgard-flower-2" class="color-region" cx="142" cy="650" r="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dgard-bush" data-region-id="dgard-bush" class="color-region" cx="655" cy="640" rx="88" ry="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="455" cy="355" r="11" fill="#222222" /><circle cx="451.7" cy="351.7" r="3.52" fill="#FFFFFF" />
+    <path d="M428 392 Q460 412 488 390" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <circle cx="625" cy="468" r="18" fill="#222222" />
+    <path d="M625 524 V645" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="142" cy="650" r="14" fill="#222222" />
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A bright smiling sun with large triangular rays all around">
+  <g id="color-regions">
+    <rect id="sun-sky" data-region-id="sun-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-1" data-region-id="sun-ray-1" class="color-region" points="355,195 400,62 445,195" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-2" data-region-id="sun-ray-2" class="color-region" points="505,228 635,148 565,288" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-3" data-region-id="sun-ray-3" class="color-region" points="605,355 738,400 605,445" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-4" data-region-id="sun-ray-4" class="color-region" points="565,512 635,652 505,572" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-5" data-region-id="sun-ray-5" class="color-region" points="445,605 400,738 355,605" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-6" data-region-id="sun-ray-6" class="color-region" points="295,572 165,652 235,512" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-7" data-region-id="sun-ray-7" class="color-region" points="195,445 62,400 195,355" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sun-ray-8" data-region-id="sun-ray-8" class="color-region" points="235,288 165,148 295,228" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sun-center" data-region-id="sun-center" class="color-region" cx="400" cy="400" r="198" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sun-cheek-left" data-region-id="sun-cheek-left" class="color-region" cx="292" cy="438" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sun-cheek-right" data-region-id="sun-cheek-right" class="color-region" cx="508" cy="438" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="335" cy="365" r="16" fill="#222222" /><circle cx="330.2" cy="360.2" r="5.12" fill="#FFFFFF" />
+    <circle cx="465" cy="365" r="16" fill="#222222" /><circle cx="460.2" cy="360.2" r="5.12" fill="#FFFFFF" />
+    <path d="M338 445 Q400 498 462 445" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" />
+  </g>
+</svg>

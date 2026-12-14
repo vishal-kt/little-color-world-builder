@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling steam locomotive train puffing clouds along the tracks">
+  <g id="color-regions">
+    <rect id="train-sky" data-region-id="train-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-ground" data-region-id="train-ground" class="color-region" x="24" y="580" width="752" height="196" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="train-puff-1" data-region-id="train-puff-1" class="color-region" cx="555" cy="165" r="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="train-puff-2" data-region-id="train-puff-2" class="color-region" cx="455" cy="125" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-chimney" data-region-id="train-chimney" class="color-region" x="515" y="220" width="72" height="130" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-cab" data-region-id="train-cab" class="color-region" x="155" y="245" width="195" height="290" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-window" data-region-id="train-window" class="color-region" x="195" y="285" width="115" height="100" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-roof" data-region-id="train-roof" class="color-region" x="135" y="215" width="235" height="38" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="train-boiler" data-region-id="train-boiler" class="color-region" x="350" y="345" width="285" height="190" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="train-cowcatcher" data-region-id="train-cowcatcher" class="color-region" points="635,470 725,555 635,555" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="train-wheel-1" data-region-id="train-wheel-1" class="color-region" cx="245" cy="555" r="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="train-wheel-2" data-region-id="train-wheel-2" class="color-region" cx="425" cy="565" r="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="train-wheel-3" data-region-id="train-wheel-3" class="color-region" cx="565" cy="565" r="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="245" cy="555" r="24" fill="#222222" />
+    <circle cx="425" cy="565" r="20" fill="#222222" />
+    <circle cx="565" cy="565" r="20" fill="#222222" />
+    <path d="M60 645 H740" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M120 645 V675 M220 645 V675 M320 645 V675 M420 645 V675 M520 645 V675 M620 645 V675" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

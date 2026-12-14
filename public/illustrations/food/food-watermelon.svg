@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A giant happy watermelon wedge slice with crisp rind and big seeds">
+  <g id="color-regions">
+    <rect id="mel-bg" data-region-id="mel-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mel-rind-outer" data-region-id="mel-rind-outer" class="color-region" d="M82 325 A318 318 0 0 0 718 325 L672 325 A272 272 0 0 1 128 325 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mel-rind-inner" data-region-id="mel-rind-inner" class="color-region" d="M128 325 A272 272 0 0 0 672 325 L638 325 A238 238 0 0 1 162 325 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mel-flesh" data-region-id="mel-flesh" class="color-region" d="M162 325 H638 A238 238 0 0 1 162 325 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="mel-seed-1" data-region-id="mel-seed-1" class="color-region" cx="265" cy="405" rx="18" ry="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-18 265 405)" />
+    <ellipse id="mel-seed-2" data-region-id="mel-seed-2" class="color-region" cx="355" cy="488" rx="18" ry="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="mel-seed-3" data-region-id="mel-seed-3" class="color-region" cx="445" cy="488" rx="18" ry="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="mel-seed-4" data-region-id="mel-seed-4" class="color-region" cx="535" cy="405" rx="18" ry="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(18 535 405)" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="345" cy="385" r="14" fill="#222222" /><circle cx="340.8" cy="380.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="455" cy="385" r="14" fill="#222222" /><circle cx="450.8" cy="380.8" r="4.48" fill="#FFFFFF" />
+    <path d="M358 428 Q400 458 442 428" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

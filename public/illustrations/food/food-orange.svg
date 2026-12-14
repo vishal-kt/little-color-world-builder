@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A round happy orange fruit beside a wedge slice with juicy segments">
+  <g id="color-regions">
+    <rect id="org-bg" data-region-id="org-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="org-leaf" data-region-id="org-leaf" class="color-region" d="M325 188 C385 112 495 118 492 195 C475 245 385 238 325 212 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="org-whole" data-region-id="org-whole" class="color-region" cx="315" cy="415" r="198" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="org-slice-rind" data-region-id="org-slice-rind" class="color-region" d="M395 568 A175 175 0 0 0 735 568 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="org-seg-1" data-region-id="org-seg-1" class="color-region" d="M435 582 L565 582 L475 668 A135 135 0 0 1 435 582 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="org-seg-2" data-region-id="org-seg-2" class="color-region" d="M565 582 L488 675 A135 135 0 0 0 642 675 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="org-seg-3" data-region-id="org-seg-3" class="color-region" d="M565 582 L695 582 A135 135 0 0 1 655 668 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="258" cy="392" r="14" fill="#222222" /><circle cx="253.8" cy="387.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="372" cy="392" r="14" fill="#222222" /><circle cx="367.8" cy="387.8" r="4.48" fill="#FFFFFF" />
+    <path d="M268 452 Q315 492 362 452" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <circle cx="198" cy="345" r="6" fill="#222222" />
+    <circle cx="225" cy="485" r="6" fill="#222222" />
+    <circle cx="425" cy="345" r="6" fill="#222222" />
+  </g>
+</svg>

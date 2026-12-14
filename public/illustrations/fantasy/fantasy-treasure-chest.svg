@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="An open wooden treasure chest overflowing with shiny coins and gems">
+  <g id="color-regions">
+    <rect id="chest-bg" data-region-id="chest-bg" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="chest-sand" data-region-id="chest-sand" class="color-region" d="M24 575 Q400 535 776 575 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="chest-lid" data-region-id="chest-lid" class="color-region" d="M145 345 C145 165 655 165 655 345 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="chest-coin-1" data-region-id="chest-coin-1" class="color-region" cx="265" cy="355" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="chest-coin-2" data-region-id="chest-coin-2" class="color-region" cx="368" cy="335" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="chest-coin-3" data-region-id="chest-coin-3" class="color-region" cx="478" cy="345" r="54" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="chest-gem" data-region-id="chest-gem" class="color-region" points="535,345 585,280 635,345 585,405" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="chest-box" data-region-id="chest-box" class="color-region" x="145" y="385" width="510" height="265" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="chest-band-left" data-region-id="chest-band-left" class="color-region" x="225" y="385" width="48" height="265" rx="6" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="chest-band-right" data-region-id="chest-band-right" class="color-region" x="527" y="385" width="48" height="265" rx="6" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="chest-lock" data-region-id="chest-lock" class="color-region" x="358" y="368" width="84" height="98" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="400" cy="412" r="12" fill="#222222" />
+    <path d="M400 424 V444" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M145 480 H655 M145 565 H655" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A retro space rocket ship zooming diagonally across a starry galaxy">
+  <g id="color-regions">
+    <rect id="rship-space" data-region-id="rship-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rship-flame" data-region-id="rship-flame" class="color-region" d="M125 675 C115 588 188 538 258 542 L262 615 C225 662 165 695 125 675 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rship-fin-top" data-region-id="rship-fin-top" class="color-region" d="M325 320 L195 305 L245 435 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rship-fin-bot" data-region-id="rship-fin-bot" class="color-region" d="M480 475 L495 605 L365 555 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rship-hull" data-region-id="rship-hull" class="color-region" d="M655 145 C525 145 365 255 245 435 L365 555 C545 435 655 275 655 145 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rship-nose" data-region-id="rship-nose" class="color-region" d="M655 145 C592 148 535 175 485 212 L588 315 C625 265 652 208 655 145 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="rship-porthole" data-region-id="rship-porthole" class="color-region" cx="435" cy="365" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="rship-star-1" data-region-id="rship-star-1" class="color-region" points="155,103 169,136 204,139 178,162 186,197 155,179 124,197 132,162 106,139 141,136" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="rship-star-2" data-region-id="rship-star-2" class="color-region" points="655,591 669,626 706,628 678,652 687,689 655,669 623,689 632,652 604,628 641,626" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="415" cy="355" r="10" fill="#222222" /><circle cx="412" cy="352" r="3.2" fill="#FFFFFF" />
+    <circle cx="455" cy="355" r="10" fill="#222222" /><circle cx="452" cy="352" r="3.2" fill="#FFFFFF" />
+    <path d="M418 388 Q435 402 452 388" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

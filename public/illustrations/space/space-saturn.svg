@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling planet Saturn with wide tilted rings floating among stars">
+  <g id="color-regions">
+    <rect id="sat-space" data-region-id="sat-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sat-ring-back" data-region-id="sat-ring-back" class="color-region" d="M95 478 C72 405 215 305 400 268 C585 232 728 265 705 338 C685 305 555 288 405 318 C255 348 135 415 95 478 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="sat-planet" data-region-id="sat-planet" class="color-region" cx="400" cy="400" r="185" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sat-stripe-top" data-region-id="sat-stripe-top" class="color-region" d="M245 305 Q400 265 555 305 L575 355 Q400 315 225 355 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="sat-ring-front" data-region-id="sat-ring-front" class="color-region" d="M95 478 C122 548 282 545 452 505 C622 465 732 395 705 338 C675 398 565 445 435 472 C295 502 155 508 95 478 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="sat-star-1" data-region-id="sat-star-1" class="color-region" points="150,103 164,136 199,139 173,162 181,197 150,179 119,197 127,162 101,139 136,136" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="sat-star-2" data-region-id="sat-star-2" class="color-region" points="655,571 669,606 706,608 678,632 687,669 655,649 623,669 632,632 604,608 641,606" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sat-moon" data-region-id="sat-moon" class="color-region" cx="645" cy="145" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="352" cy="385" r="14" fill="#222222" /><circle cx="347.8" cy="380.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="448" cy="385" r="14" fill="#222222" /><circle cx="443.8" cy="380.8" r="4.48" fill="#FFFFFF" />
+    <path d="M362 428 Q400 455 438 428" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A gentle long-neck brontosaurus dinosaur standing by fluffy clouds">
+  <g id="color-regions">
+    <rect id="bronto-sky" data-region-id="bronto-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bronto-ground" data-region-id="bronto-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bronto-cloud" data-region-id="bronto-cloud" class="color-region" d="M115 170 C90 170 72 152 72 132 C72 112 88 96 108 95 C118 72 142 58 170 58 C202 58 228 80 232 108 C250 112 264 126 264 144 C264 160 250 170 232 170 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bronto-tail" data-region-id="bronto-tail" class="color-region" d="M245 485 C155 520 88 505 55 460 C105 478 168 468 250 422 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="bronto-leg-1" data-region-id="bronto-leg-1" class="color-region" x="258" y="520" width="62" height="148" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bronto-leg-2" data-region-id="bronto-leg-2" class="color-region" x="344" y="525" width="62" height="144" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bronto-leg-3" data-region-id="bronto-leg-3" class="color-region" x="442" y="520" width="62" height="148" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bronto-body" data-region-id="bronto-body" class="color-region" cx="385" cy="470" rx="152" ry="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bronto-neck" data-region-id="bronto-neck" class="color-region" d="M475 420 C512 310 532 200 578 165 L635 198 C595 245 572 355 545 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="bronto-head" data-region-id="bronto-head" class="color-region" cx="636" cy="184" rx="72" ry="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bronto-spot-1" data-region-id="bronto-spot-1" class="color-region" cx="330" cy="455" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bronto-spot-2" data-region-id="bronto-spot-2" class="color-region" cx="425" cy="442" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="648" cy="174" r="11" fill="#222222" /><circle cx="644.7" cy="170.7" r="3.52" fill="#FFFFFF" />
+    <path d="M622 206 Q654 224 686 204" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

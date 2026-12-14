@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A symmetrical cartoon butterfly with spotted wings flying in the sky">
+  <g id="color-regions">
+    <rect id="bfly-sky" data-region-id="bfly-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bfly-wing-tl" data-region-id="bfly-wing-tl" class="color-region" d="M368 385 C235 165 75 185 88 335 C98 445 235 468 368 445 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bfly-wing-tr" data-region-id="bfly-wing-tr" class="color-region" d="M432 385 C565 165 725 185 712 335 C702 445 565 468 432 445 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bfly-wing-bl" data-region-id="bfly-wing-bl" class="color-region" d="M368 455 C215 475 135 615 215 675 C285 722 365 625 380 515 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bfly-wing-br" data-region-id="bfly-wing-br" class="color-region" d="M432 455 C585 475 665 615 585 675 C515 722 435 625 420 515 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="bfly-spot-tl" data-region-id="bfly-spot-tl" class="color-region" cx="208" cy="325" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bfly-spot-tr" data-region-id="bfly-spot-tr" class="color-region" cx="592" cy="325" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bfly-spot-bl" data-region-id="bfly-spot-bl" class="color-region" cx="265" cy="575" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bfly-spot-br" data-region-id="bfly-spot-br" class="color-region" cx="535" cy="575" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bfly-body" data-region-id="bfly-body" class="color-region" cx="400" cy="475" rx="46" ry="152" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bfly-head" data-region-id="bfly-head" class="color-region" cx="400" cy="292" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M372 238 C345 165 298 152 285 182 M428 238 C455 165 502 152 515 182" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="285" cy="182" r="12" fill="#222222" />
+    <circle cx="515" cy="182" r="12" fill="#222222" />
+    <circle cx="378" cy="285" r="10" fill="#222222" /><circle cx="375" cy="282" r="3.2" fill="#FFFFFF" />
+    <circle cx="422" cy="285" r="10" fill="#222222" /><circle cx="419" cy="282" r="3.2" fill="#FFFFFF" />
+    <path d="M380 316 Q400 332 420 316" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

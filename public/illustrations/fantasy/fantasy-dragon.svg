@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling cartoon dragon with cute wings and a little fire puff">
+  <g id="color-regions">
+    <rect id="drag-sky" data-region-id="drag-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="drag-ground" data-region-id="drag-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="drag-wing-left" data-region-id="drag-wing-left" class="color-region" d="M275 385 C155 265 112 315 135 425 C175 405 218 425 265 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="drag-wing-right" data-region-id="drag-wing-right" class="color-region" d="M505 385 C625 265 668 315 645 425 C605 405 562 425 515 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="drag-tail" data-region-id="drag-tail" class="color-region" d="M268 545 C165 568 102 528 92 478 C142 502 195 495 275 480 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="drag-body" data-region-id="drag-body" class="color-region" cx="390" cy="505" rx="138" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="drag-belly" data-region-id="drag-belly" class="color-region" cx="390" cy="525" rx="78" ry="95" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="drag-horn-left" data-region-id="drag-horn-left" class="color-region" points="322,195 288,118 362,168" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="drag-horn-right" data-region-id="drag-horn-right" class="color-region" points="458,195 492,118 418,168" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="drag-head" data-region-id="drag-head" class="color-region" cx="390" cy="275" r="114" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="drag-left-foot" data-region-id="drag-left-foot" class="color-region" cx="312" cy="650" rx="58" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="drag-right-foot" data-region-id="drag-right-foot" class="color-region" cx="468" cy="650" rx="58" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="drag-flame" data-region-id="drag-flame" class="color-region" d="M555 285 C625 245 695 275 685 322 C675 362 612 362 555 325 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="348" cy="260" r="13" fill="#222222" /><circle cx="344.1" cy="256.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="432" cy="260" r="13" fill="#222222" /><circle cx="428.1" cy="256.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="375" cy="305" r="6" fill="#222222" />
+    <circle cx="405" cy="305" r="6" fill="#222222" />
+    <path d="M355 335 Q390 362 425 335" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M332 475 H448 M325 520 H455 M335 565 H445" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

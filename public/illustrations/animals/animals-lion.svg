@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon lion with a big fluffy mane sitting on savanna grass">
+  <g id="color-regions">
+    <rect id="lion-sky" data-region-id="lion-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="lion-ground" data-region-id="lion-ground" class="color-region" d="M24 555 Q400 510 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="lion-tail" data-region-id="lion-tail" class="color-region" d="M515 530 C600 520 645 455 628 385 C622 365 594 370 596 392 C602 440 572 480 505 492 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="lion-tail-tuft" data-region-id="lion-tail-tuft" class="color-region" cx="612" cy="355" rx="34" ry="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="lion-body" data-region-id="lion-body" class="color-region" cx="400" cy="525" rx="134" ry="132" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="lion-belly" data-region-id="lion-belly" class="color-region" cx="400" cy="545" rx="74" ry="84" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="lion-left-paw" data-region-id="lion-left-paw" class="color-region" cx="318" cy="648" rx="52" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="lion-right-paw" data-region-id="lion-right-paw" class="color-region" cx="482" cy="648" rx="52" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="lion-mane" data-region-id="lion-mane" class="color-region" d="M400 76 C445 72 484 102 512 120 C556 124 585 162 582 204 C615 236 615 288 582 320 C585 364 556 402 512 406 C484 426 445 450 400 446 C355 450 316 426 288 406 C244 402 215 364 218 320 C185 288 185 236 218 204 C215 162 244 124 288 120 C316 102 355 72 400 76 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="lion-left-ear" data-region-id="lion-left-ear" class="color-region" cx="284" cy="170" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="lion-right-ear" data-region-id="lion-right-ear" class="color-region" cx="516" cy="170" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="lion-face" data-region-id="lion-face" class="color-region" cx="400" cy="268" r="124" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="352" cy="250" r="12" fill="#222222" /><circle cx="348.4" cy="246.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="448" cy="250" r="12" fill="#222222" /><circle cx="444.4" cy="246.4" r="3.84" fill="#FFFFFF" />
+    <polygon points="380,285 420,285 400,310" fill="#222222" />
+    <path d="M400 310 V328 M400 328 Q380 348 358 334 M400 328 Q420 348 442 334" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M295 292 L338 296 M290 316 L336 314 M505 292 L462 296 M510 316 L464 314" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A diamond kite soaring in a breezy sky with ribbon bows along its tail">
+  <g id="color-regions">
+    <rect id="kite-sky" data-region-id="kite-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="kite-cloud" data-region-id="kite-cloud" class="color-region" d="M105 210 C82 210 65 192 65 172 C65 152 82 135 102 135 C112 112 138 96 165 96 C198 96 225 118 228 148 C248 152 260 166 260 182 C260 198 245 210 228 210 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="kite-tl" data-region-id="kite-tl" class="color-region" points="445,88 265,305 445,305" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-tr" data-region-id="kite-tr" class="color-region" points="445,88 625,305 445,305" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-bl" data-region-id="kite-bl" class="color-region" points="445,305 265,305 445,545" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-br" data-region-id="kite-br" class="color-region" points="445,305 625,305 445,545" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-bow-1" data-region-id="kite-bow-1" class="color-region" points="335,625 275,585 275,655" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-bow-2" data-region-id="kite-bow-2" class="color-region" points="335,625 395,585 395,655" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-bow-3" data-region-id="kite-bow-3" class="color-region" points="195,705 145,672 145,738" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="kite-bow-4" data-region-id="kite-bow-4" class="color-region" points="195,705 245,672 245,738" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M445 545 C425 605 385 625 335 625 C275 625 255 685 195 705 C145 722 95 712 68 688" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

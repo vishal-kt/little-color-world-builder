@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful striped umbrella under falling raindrops">
+  <g id="color-regions">
+    <rect id="umb-sky" data-region-id="umb-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="umb-panel-1" data-region-id="umb-panel-1" class="color-region" d="M95 435 C115 245 245 155 400 155 C315 225 268 325 248 435 C205 405 145 405 95 435 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-panel-2" data-region-id="umb-panel-2" class="color-region" d="M248 435 C268 325 315 225 400 155 C382 245 382 345 400 435 C355 405 292 405 248 435 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-panel-3" data-region-id="umb-panel-3" class="color-region" d="M400 435 C418 345 418 245 400 155 C485 225 532 325 552 435 C508 405 445 405 400 435 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-panel-4" data-region-id="umb-panel-4" class="color-region" d="M552 435 C532 325 485 225 400 155 C555 155 685 245 705 435 C655 405 595 405 552 435 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-handle" data-region-id="umb-handle" class="color-region" d="M385 435 H415 V635 C415 698 325 712 308 655 C300 628 335 618 345 642 C352 662 385 662 385 632 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-drop-1" data-region-id="umb-drop-1" class="color-region" d="M145 105 C175 152 178 198 145 208 C112 198 115 152 145 105 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="umb-drop-2" data-region-id="umb-drop-2" class="color-region" d="M655 105 C685 152 688 198 655 208 C622 198 625 152 655 105 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M400 118 V155" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

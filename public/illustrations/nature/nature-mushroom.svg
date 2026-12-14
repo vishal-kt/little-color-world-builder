@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A pair of cheerful spotted mushrooms growing in the forest grass">
+  <g id="color-regions">
+    <rect id="mush-sky" data-region-id="mush-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mush-grass" data-region-id="mush-grass" class="color-region" d="M24 575 Q400 535 776 575 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mush-big-stem" data-region-id="mush-big-stem" class="color-region" d="M265 405 H445 L468 665 H242 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mush-big-cap" data-region-id="mush-big-cap" class="color-region" d="M125 425 C125 165 585 165 585 425 C465 455 245 455 125 425 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="mush-spot-1" data-region-id="mush-spot-1" class="color-region" cx="245" cy="325" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="mush-spot-2" data-region-id="mush-spot-2" class="color-region" cx="368" cy="245" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="mush-spot-3" data-region-id="mush-spot-3" class="color-region" cx="475" cy="338" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mush-small-stem" data-region-id="mush-small-stem" class="color-region" d="M575 525 H655 L668 675 H562 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mush-small-cap" data-region-id="mush-small-cap" class="color-region" d="M495 538 C495 415 735 415 735 538 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="322" cy="515" r="12" fill="#222222" /><circle cx="318.4" cy="511.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="388" cy="515" r="12" fill="#222222" /><circle cx="384.4" cy="511.4" r="3.84" fill="#FFFFFF" />
+    <path d="M325 558 Q355 582 385 558" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

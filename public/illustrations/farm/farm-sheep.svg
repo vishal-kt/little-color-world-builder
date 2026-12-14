@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A fluffy cartoon wooly sheep smiling on a grassy hill">
+  <g id="color-regions">
+    <rect id="sheep-sky" data-region-id="sheep-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sheep-hill" data-region-id="sheep-hill" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="sheep-sun" data-region-id="sheep-sun" class="color-region" cx="665" cy="130" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="sheep-leg-1" data-region-id="sheep-leg-1" class="color-region" x="285" y="535" width="52" height="132" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="sheep-leg-2" data-region-id="sheep-leg-2" class="color-region" x="368" y="545" width="52" height="124" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="sheep-leg-3" data-region-id="sheep-leg-3" class="color-region" x="462" y="545" width="52" height="124" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="sheep-leg-4" data-region-id="sheep-leg-4" class="color-region" x="532" y="535" width="52" height="132" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sheep-wool" data-region-id="sheep-wool" class="color-region" d="M245 368 C220 305 275 245 342 260 C375 215 462 215 495 260 C562 245 620 305 595 368 C642 408 625 492 562 508 C552 565 465 582 420 548 C375 582 288 565 278 508 C215 492 198 408 245 368 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="sheep-ear-left" data-region-id="sheep-ear-left" class="color-region" cx="178" cy="345" rx="48" ry="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 178 345)" />
+    <ellipse id="sheep-ear-right" data-region-id="sheep-ear-right" class="color-region" cx="332" cy="345" rx="48" ry="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 332 345)" />
+    <ellipse id="sheep-face" data-region-id="sheep-face" class="color-region" cx="255" cy="395" rx="78" ry="92" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sheep-puff" data-region-id="sheep-puff" class="color-region" cx="255" cy="302" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="228" cy="385" r="11" fill="#222222" /><circle cx="224.7" cy="381.7" r="3.52" fill="#FFFFFF" />
+    <circle cx="282" cy="385" r="11" fill="#222222" /><circle cx="278.7" cy="381.7" r="3.52" fill="#FFFFFF" />
+    <path d="M235 435 Q255 454 275 435" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling bright comet zooming with a three-stripe glowing tail">
+  <g id="color-regions">
+    <rect id="comet-space" data-region-id="comet-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="comet-tail-top" data-region-id="comet-tail-top" class="color-region" d="M285 415 C385 265 535 165 715 115 C645 215 515 315 365 445 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="comet-tail-mid" data-region-id="comet-tail-mid" class="color-region" d="M325 455 C455 325 585 245 735 215 C655 325 525 415 395 495 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="comet-tail-bot" data-region-id="comet-tail-bot" class="color-region" d="M355 505 C485 405 595 365 715 345 C635 455 505 515 395 555 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="comet-head" data-region-id="comet-head" class="color-region" cx="255" cy="525" r="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="comet-star-1" data-region-id="comet-star-1" class="color-region" points="155,117 170,154 210,157 180,183 189,222 155,201 121,222 130,183 100,157 140,154" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="comet-star-2" data-region-id="comet-star-2" class="color-region" points="635,567 650,604 690,607 660,633 669,672 635,651 601,672 610,633 580,607 620,604" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="comet-mini-planet" data-region-id="comet-mini-planet" class="color-region" cx="175" cy="345" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="215" cy="505" r="14" fill="#222222" /><circle cx="210.8" cy="500.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="295" cy="505" r="14" fill="#222222" /><circle cx="290.8" cy="500.8" r="4.48" fill="#FFFFFF" />
+    <path d="M218 562 Q255 592 292 562" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

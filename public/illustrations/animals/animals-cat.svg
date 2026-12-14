@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful sitting kitten with a collar bell and yarn ball">
+  <g id="color-regions">
+    <rect id="cat-backdrop" data-region-id="cat-backdrop" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="cat-floor" data-region-id="cat-floor" class="color-region" d="M24 560 H776 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cat-tail" data-region-id="cat-tail" class="color-region" d="M515 545 C615 540 675 460 655 370 C645 325 602 325 595 362 C588 415 562 475 505 490 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="cat-body" data-region-id="cat-body" class="color-region" cx="380" cy="505" rx="138" ry="155" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cat-belly" data-region-id="cat-belly" class="color-region" cx="380" cy="525" rx="76" ry="98" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cat-left-paw" data-region-id="cat-left-paw" class="color-region" cx="310" cy="645" rx="52" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cat-right-paw" data-region-id="cat-right-paw" class="color-region" cx="450" cy="645" rx="52" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="cat-left-ear" data-region-id="cat-left-ear" class="color-region" points="252,250 232,118 345,188" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="cat-right-ear" data-region-id="cat-right-ear" class="color-region" points="508,250 528,118 415,188" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cat-head" data-region-id="cat-head" class="color-region" cx="380" cy="275" r="128" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="cat-collar" data-region-id="cat-collar" class="color-region" x="292" y="378" width="176" height="34" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cat-bell" data-region-id="cat-bell" class="color-region" cx="380" cy="424" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cat-yarn-ball" data-region-id="cat-yarn-ball" class="color-region" cx="165" cy="625" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="332" cy="260" r="13" fill="#222222" /><circle cx="328.1" cy="256.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="428" cy="260" r="13" fill="#222222" /><circle cx="424.1" cy="256.1" r="4.16" fill="#FFFFFF" />
+    <polygon points="366,294 394,294 380,312" fill="#222222" />
+    <path d="M380 312 V326 M380 326 Q362 344 342 332 M380 326 Q398 344 418 332" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M260 282 L310 290 M255 308 L308 308 M265 332 L310 324" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M500 282 L450 290 M505 308 L452 308 M495 332 L450 324" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M120 605 Q165 575 215 615 M112 635 Q165 612 220 648 M132 668 Q175 650 205 676" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M298 640 V660 M322 640 V660 M438 640 V660 M462 640 V660" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful toy marching drum with zigzag stripes and two drumsticks">
+  <g id="color-regions">
+    <rect id="drum-bg" data-region-id="drum-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="drum-stick-left" data-region-id="drum-stick-left" class="color-region" x="165" y="135" width="225" height="26" rx="13" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(32 277 148)" />
+    <circle id="drum-tip-left" data-region-id="drum-tip-left" class="color-region" cx="368" cy="215" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="drum-stick-right" data-region-id="drum-stick-right" class="color-region" x="410" y="135" width="225" height="26" rx="13" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-32 522 148)" />
+    <circle id="drum-tip-right" data-region-id="drum-tip-right" class="color-region" cx="432" cy="215" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="drum-body" data-region-id="drum-body" class="color-region" d="M145 345 H655 V615 C655 685 145 685 145 615 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="drum-tri-1" data-region-id="drum-tri-1" class="color-region" points="145,395 272,625 398,395" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="drum-tri-2" data-region-id="drum-tri-2" class="color-region" points="398,395 525,625 655,395" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="drum-top" data-region-id="drum-top" class="color-region" cx="400" cy="345" rx="255" ry="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M145 605 Q400 688 655 605" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cartoon rocket blasting off with big flames and stars">
+  <g id="color-regions">
+    <rect id="vrock-sky" data-region-id="vrock-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="vrock-planet" data-region-id="vrock-planet" class="color-region" cx="140" cy="165" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="vrock-moon" data-region-id="vrock-moon" class="color-region" cx="655" cy="185" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="vrock-flame-outer" data-region-id="vrock-flame-outer" class="color-region" d="M335 555 C312 635 352 715 400 742 C448 715 488 635 465 555 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="vrock-flame-inner" data-region-id="vrock-flame-inner" class="color-region" d="M365 555 C355 612 375 662 400 682 C425 662 445 612 435 555 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="vrock-fin-left" data-region-id="vrock-fin-left" class="color-region" d="M290 420 C205 465 182 548 212 605 L312 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="vrock-fin-right" data-region-id="vrock-fin-right" class="color-region" d="M510 420 C595 465 618 548 588 605 L488 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="vrock-body" data-region-id="vrock-body" class="color-region" d="M400 88 C495 155 525 320 505 555 H295 C275 320 305 155 400 88 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="vrock-nose" data-region-id="vrock-nose" class="color-region" d="M400 88 C448 122 478 175 492 238 H308 C322 175 352 122 400 88 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="vrock-window" data-region-id="vrock-window" class="color-region" cx="400" cy="355" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="vrock-stripe" data-region-id="vrock-stripe" class="color-region" x="298" y="472" width="204" height="48" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="195" cy="580" r="9" fill="#222222" />
+    <circle cx="635" cy="560" r="9" fill="#222222" />
+    <path d="M120 340 V370 M105 355 H135 M650 370 V400 M635 385 H665" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

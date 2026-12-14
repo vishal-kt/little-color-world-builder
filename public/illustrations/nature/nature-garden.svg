@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful backyard garden with a picket fence, watering can, and three flowers">
+  <g id="color-regions">
+    <rect id="gard-sky" data-region-id="gard-sky" class="color-region" x="24" y="24" width="752" height="515" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="gard-sun" data-region-id="gard-sun" class="color-region" cx="668" cy="125" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="gard-fence" data-region-id="gard-fence" class="color-region" d="M24 375 L75 330 L125 375 V535 H24 Z M135 375 L185 330 L235 375 V535 H135 Z M245 375 L295 330 L345 375 V535 H245 Z M355 375 L405 330 L455 375 V535 H355 Z M465 375 L515 330 L565 375 V535 H465 Z M575 375 L625 330 L675 375 V535 H575 Z M685 375 L730 330 L776 375 V535 H685 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="gard-soil" data-region-id="gard-soil" class="color-region" d="M24 535 Q400 505 776 535 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="gard-flw-1" data-region-id="gard-flw-1" class="color-region" cx="165" cy="445" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="gard-flw-2" data-region-id="gard-flw-2" class="color-region" cx="325" cy="415" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="gard-flw-3" data-region-id="gard-flw-3" class="color-region" cx="485" cy="455" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="gard-can-body" data-region-id="gard-can-body" class="color-region" x="565" y="545" width="152" height="148" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="gard-can-spout" data-region-id="gard-can-spout" class="color-region" d="M565 625 L475 565 L498 538 L565 588 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="165" cy="445" r="20" fill="#222222" />
+    <circle cx="325" cy="415" r="22" fill="#222222" />
+    <circle cx="485" cy="455" r="18" fill="#222222" />
+    <path d="M165 503 V625 M325 477 V635 M485 511 V625" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M717 572 C758 572 758 665 717 665" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A sturdy farm tractor with giant back wheels and a smokestack">
+  <g id="color-regions">
+    <rect id="trac-sky" data-region-id="trac-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="trac-field" data-region-id="trac-field" class="color-region" d="M24 565 Q400 530 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="trac-exhaust" data-region-id="trac-exhaust" class="color-region" x="545" y="215" width="42" height="130" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="trac-roof" data-region-id="trac-roof" class="color-region" x="175" y="195" width="255" height="38" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="trac-cab" data-region-id="trac-cab" class="color-region" x="200" y="232" width="205" height="218" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="trac-window" data-region-id="trac-window" class="color-region" x="232" y="262" width="142" height="128" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="trac-hood" data-region-id="trac-hood" class="color-region" d="M405 330 H625 Q665 330 665 375 V498 H405 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="trac-big-wheel" data-region-id="trac-big-wheel" class="color-region" cx="275" cy="540" r="122" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="trac-big-hub" data-region-id="trac-big-hub" class="color-region" cx="275" cy="540" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="trac-small-wheel" data-region-id="trac-small-wheel" class="color-region" cx="585" cy="588" r="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="trac-small-hub" data-region-id="trac-small-hub" class="color-region" cx="585" cy="588" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M445 372 H595 M445 405 H595 M445 438 H595" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="275" cy="540" r="14" fill="#222222" />
+    <circle cx="585" cy="588" r="10" fill="#222222" />
+  </g>
+</svg>

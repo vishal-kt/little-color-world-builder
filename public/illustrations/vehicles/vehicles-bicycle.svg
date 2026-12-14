@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A kid-friendly bicycle with a front basket on a park path">
+  <g id="color-regions">
+    <rect id="bike-sky" data-region-id="bike-sky" class="color-region" x="24" y="24" width="752" height="545" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bike-path" data-region-id="bike-path" class="color-region" x="24" y="565" width="752" height="211" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bike-wheel-left" data-region-id="bike-wheel-left" class="color-region" cx="215" cy="535" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bike-wheel-left-in" data-region-id="bike-wheel-left-in" class="color-region" cx="215" cy="535" r="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bike-wheel-right" data-region-id="bike-wheel-right" class="color-region" cx="585" cy="535" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bike-wheel-right-in" data-region-id="bike-wheel-right-in" class="color-region" cx="585" cy="535" r="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="bike-frame" data-region-id="bike-frame" class="color-region" points="215,535 335,345 525,355 405,535" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bike-seat" data-region-id="bike-seat" class="color-region" x="278" y="280" width="108" height="36" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bike-basket" data-region-id="bike-basket" class="color-region" d="M545 275 H678 L658 388 H565 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="bike-bell" data-region-id="bike-bell" class="color-region" cx="515" cy="265" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M335 345 L330 316 M525 355 L505 268 H545 M525 355 L585 535" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M215 462 V608 M142 535 H288 M585 462 V608 M512 535 H658" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="405" cy="535" r="18" fill="#222222" />
+  </g>
+</svg>

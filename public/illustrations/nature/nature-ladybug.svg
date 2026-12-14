@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly spotted ladybug resting on a big garden leaf">
+  <g id="color-regions">
+    <rect id="lady-bg" data-region-id="lady-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="lady-leaf" data-region-id="lady-leaf" class="color-region" d="M82 545 C145 315 585 285 718 515 C595 725 185 735 82 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="lady-head" data-region-id="lady-head" class="color-region" cx="400" cy="228" r="92" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="lady-wing-left" data-region-id="lady-wing-left" class="color-region" d="M400 282 C235 282 175 435 215 575 C248 655 345 675 400 662 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="lady-wing-right" data-region-id="lady-wing-right" class="color-region" d="M400 282 C565 282 625 435 585 575 C552 655 455 675 400 662 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="lady-spot-1" data-region-id="lady-spot-1" class="color-region" cx="288" cy="395" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="lady-spot-2" data-region-id="lady-spot-2" class="color-region" cx="312" cy="545" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="lady-spot-3" data-region-id="lady-spot-3" class="color-region" cx="512" cy="395" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="lady-spot-4" data-region-id="lady-spot-4" class="color-region" cx="488" cy="545" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M362 145 C335 95 298 92 292 122 M438 145 C465 95 502 92 508 122" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="292" cy="122" r="11" fill="#222222" />
+    <circle cx="508" cy="122" r="11" fill="#222222" />
+    <circle cx="365" cy="212" r="12" fill="#222222" /><circle cx="361.4" cy="208.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="435" cy="212" r="12" fill="#222222" /><circle cx="431.4" cy="208.4" r="3.84" fill="#FFFFFF" />
+    <path d="M368 252 Q400 272 432 252" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

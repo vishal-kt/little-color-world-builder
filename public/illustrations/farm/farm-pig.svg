@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful chubby pig with a curly tail standing in a muddy puddle">
+  <g id="color-regions">
+    <rect id="pig-sky" data-region-id="pig-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="pig-ground" data-region-id="pig-ground" class="color-region" d="M24 555 Q400 515 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="pig-puddle" data-region-id="pig-puddle" class="color-region" cx="400" cy="668" rx="255" ry="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pig-leg-1" data-region-id="pig-leg-1" class="color-region" x="268" y="525" width="58" height="132" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pig-leg-2" data-region-id="pig-leg-2" class="color-region" x="355" y="535" width="58" height="122" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pig-leg-3" data-region-id="pig-leg-3" class="color-region" x="462" y="535" width="58" height="122" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pig-leg-4" data-region-id="pig-leg-4" class="color-region" x="538" y="525" width="58" height="132" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="pig-body" data-region-id="pig-body" class="color-region" cx="432" cy="452" rx="185" ry="132" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="pig-left-ear" data-region-id="pig-left-ear" class="color-region" points="205,265 182,165 278,215" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="pig-right-ear" data-region-id="pig-right-ear" class="color-region" points="355,215 415,165 395,265" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="pig-head" data-region-id="pig-head" class="color-region" cx="298" cy="338" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="pig-snout" data-region-id="pig-snout" class="color-region" cx="298" cy="372" rx="62" ry="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="255" cy="308" r="12" fill="#222222" /><circle cx="251.4" cy="304.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="342" cy="308" r="12" fill="#222222" /><circle cx="338.4" cy="304.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="278" cy="372" r="9" fill="#222222" />
+    <circle cx="318" cy="372" r="9" fill="#222222" />
+    <path d="M265 422 Q298 442 332 422" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M618 432 C668 418 682 465 655 478 C635 488 625 462 645 452 C672 442 695 475 685 505" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

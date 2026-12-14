@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A tall leafy tree with round apples growing on a sunny grassy hill">
+  <g id="color-regions">
+    <rect id="tree-sky" data-region-id="tree-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tree-hill" data-region-id="tree-hill" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="tree-sun" data-region-id="tree-sun" class="color-region" cx="135" cy="130" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tree-trunk" data-region-id="tree-trunk" class="color-region" d="M335 415 H465 L495 665 H305 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="tree-canopy" data-region-id="tree-canopy" class="color-region" d="M225 415 C145 405 125 305 185 255 C175 165 275 112 355 148 C405 85 525 105 555 182 C645 185 678 292 615 358 C638 425 565 468 485 452 C445 485 355 485 315 452 C265 468 225 445 225 415 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="tree-apple-1" data-region-id="tree-apple-1" class="color-region" cx="265" cy="295" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tree-apple-2" data-region-id="tree-apple-2" class="color-region" cx="415" cy="225" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tree-apple-3" data-region-id="tree-apple-3" class="color-region" cx="535" cy="325" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tree-apple-4" data-region-id="tree-apple-4" class="color-region" cx="368" cy="368" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M378 515 Q400 545 412 585" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M265 258 V242 M415 188 V172 M535 288 V272 M368 332 V316" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

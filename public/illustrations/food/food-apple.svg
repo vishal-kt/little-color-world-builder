@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A big happy cartoon apple with a leaf and cute little worm">
+  <g id="color-regions">
+    <rect id="apple-bg" data-region-id="apple-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="apple-stem" data-region-id="apple-stem" class="color-region" x="380" y="118" width="40" height="112" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="apple-leaf" data-region-id="apple-leaf" class="color-region" d="M420 168 C488 95 595 112 585 188 C565 245 468 232 420 198 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="apple-body" data-region-id="apple-body" class="color-region" d="M400 228 C495 185 655 245 645 435 C635 612 525 698 445 685 C418 680 412 662 400 662 C388 662 382 680 355 685 C275 698 165 612 155 435 C145 245 305 185 400 228 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="apple-shine" data-region-id="apple-shine" class="color-region" cx="248" cy="355" rx="36" ry="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(18 248 355)" />
+    <path id="apple-worm" data-region-id="apple-worm" class="color-region" d="M582 375 C645 352 708 395 692 455 C678 498 618 492 595 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="338" cy="425" r="15" fill="#222222" /><circle cx="333.5" cy="420.5" r="4.8" fill="#FFFFFF" />
+    <circle cx="462" cy="425" r="15" fill="#222222" /><circle cx="457.5" cy="420.5" r="4.8" fill="#FFFFFF" />
+    <path d="M348 488 Q400 532 452 488" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" />
+    <circle cx="652" cy="408" r="8" fill="#222222" /><circle cx="649.6" cy="405.6" r="3" fill="#FFFFFF" />
+    <path d="M638 438 Q655 450 672 438" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly cartoon elephant standing on grass under a sunny sky">
+  <g id="color-regions">
+    <rect id="elephant-sky" data-region-id="elephant-sky" class="color-region" x="20" y="20" width="760" height="580" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="elephant-sun" data-region-id="elephant-sun" class="color-region" cx="665" cy="130" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="elephant-cloud" data-region-id="elephant-cloud" class="color-region" d="M110 170 C85 170 68 152 68 130 C68 109 84 93 105 92 C114 68 139 52 167 52 C200 52 227 74 233 104 C252 107 266 123 266 142 C266 158 252 170 232 170 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-grass" data-region-id="elephant-grass" class="color-region" d="M20 570 Q400 515 780 570 L780 752 Q780 780 752 780 L48 780 Q20 780 20 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-tail" data-region-id="elephant-tail" class="color-region" d="M585 430 C635 430 668 465 662 518 C658 538 640 546 626 534 C616 525 620 508 632 504 C638 475 616 458 585 458 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-back-left-leg" data-region-id="elephant-back-left-leg" class="color-region" d="M350 510 L422 510 L422 650 Q422 678 386 678 Q350 678 350 650 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-back-right-leg" data-region-id="elephant-back-right-leg" class="color-region" d="M500 505 L572 505 L572 648 Q572 676 536 676 Q500 676 500 648 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="elephant-body" data-region-id="elephant-body" class="color-region" cx="445" cy="445" rx="165" ry="125" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="elephant-front-left-leg" data-region-id="elephant-front-left-leg" class="color-region" d="M295 510 L368 510 L368 665 Q368 692 331 692 Q295 692 295 665 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-front-right-leg" data-region-id="elephant-front-right-leg" class="color-region" d="M440 515 L512 515 L512 668 Q512 695 476 695 Q440 695 440 668 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-left-ear" data-region-id="elephant-left-ear" class="color-region" d="M235 230 C140 215 95 290 112 375 C128 452 205 470 258 425 C270 365 268 285 235 230 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="elephant-right-ear" data-region-id="elephant-right-ear" class="color-region" d="M350 225 C435 198 510 265 496 360 C482 448 408 475 352 428 C340 365 340 280 350 225 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="elephant-head" data-region-id="elephant-head" class="color-region" cx="295" cy="335" r="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="elephant-trunk" data-region-id="elephant-trunk" class="color-region" d="M240 355 C212 375 180 420 174 472 C168 525 198 564 240 555 C272 548 282 514 264 494 C250 480 232 486 228 500 C215 504 206 490 212 465 C220 434 248 406 276 392 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="elephant-flower-left" data-region-id="elephant-flower-left" class="color-region" cx="145" cy="680" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="7" stroke-linejoin="round" />
+    <circle id="elephant-flower-right" data-region-id="elephant-flower-right" class="color-region" cx="655" cy="675" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="7" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M665 36 V50 M665 210 V224 M571 130 H585 M745 130 H759 M598 63 L608 73 M722 187 L732 197 M732 63 L722 73 M608 187 L598 197" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="252" cy="312" r="12" fill="#222222" /><circle cx="248.4" cy="308.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="320" cy="312" r="12" fill="#222222" /><circle cx="316.4" cy="308.4" r="3.84" fill="#FFFFFF" />
+    <path d="M276 378 Q298 394 320 374" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M308 686 Q320 670 331 686 Q344 670 356 686" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M453 689 Q465 673 476 689 Q488 673 500 689" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M206 420 Q222 426 232 418 M194 452 Q210 458 220 450" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="145" cy="680" r="10" fill="#222222" />
+    <path d="M145 712 V754" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="655" cy="675" r="10" fill="#222222" />
+    <path d="M655 707 V750" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

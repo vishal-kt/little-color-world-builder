@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly smiling whale spouting water in the ocean">
+  <g id="color-regions">
+    <rect id="whale-sky" data-region-id="whale-sky" class="color-region" x="24" y="24" width="752" height="470" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="whale-water" data-region-id="whale-water" class="color-region" d="M24 480 Q210 445 400 480 T776 480 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="whale-spout-left" data-region-id="whale-spout-left" class="color-region" d="M425 225 C405 142 332 105 292 142 C332 152 365 178 388 228 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="whale-spout-right" data-region-id="whale-spout-right" class="color-region" d="M442 225 C462 142 535 105 575 142 C535 152 502 178 478 228 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="whale-tail" data-region-id="whale-tail" class="color-region" d="M185 450 C125 405 78 320 112 285 C150 285 185 322 205 370 C225 322 260 285 298 285 C332 320 278 410 228 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="whale-body" data-region-id="whale-body" class="color-region" d="M185 465 C225 280 515 220 645 315 C715 365 715 535 615 582 C465 650 245 595 185 465 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="whale-belly" data-region-id="whale-belly" class="color-region" d="M365 568 C475 610 595 588 648 532 C595 502 470 495 365 568 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="whale-fin" data-region-id="whale-fin" class="color-region" cx="465" cy="535" rx="68" ry="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 465 535)" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="582" cy="412" r="14" fill="#222222" /><circle cx="577.8" cy="407.8" r="4.48" fill="#FFFFFF" />
+    <path d="M558 478 Q618 508 672 472" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M120 675 Q220 645 320 675 T520 675 T710 675" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A classic country barn with a tall silo, big double doors, and clouds">
+  <g id="color-regions">
+    <rect id="barn-sky" data-region-id="barn-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="barn-grass" data-region-id="barn-grass" class="color-region" d="M24 555 Q400 520 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="barn-sun" data-region-id="barn-sun" class="color-region" cx="135" cy="130" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="barn-silo" data-region-id="barn-silo" class="color-region" x="565" y="245" width="138" height="365" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="barn-silo-dome" data-region-id="barn-silo-dome" class="color-region" d="M565 245 A69 69 0 0 1 703 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="barn-roof" data-region-id="barn-roof" class="color-region" d="M100 355 L178 212 L365 135 L552 212 L630 355 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="barn-wall" data-region-id="barn-wall" class="color-region" x="142" y="355" width="446" height="280" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="barn-loft-win" data-region-id="barn-loft-win" class="color-region" x="318" y="242" width="94" height="82" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="barn-door-left" data-region-id="barn-door-left" class="color-region" x="242" y="442" width="122" height="192" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="barn-door-right" data-region-id="barn-door-right" class="color-region" x="366" y="442" width="122" height="192" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M242 442 L364 634 M364 442 L242 634 M366 442 L488 634 M488 442 L366 634" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M318 283 H412 M365 242 V324" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

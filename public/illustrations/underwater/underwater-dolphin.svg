@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A playful dolphin leaping over ocean waves">
+  <g id="color-regions">
+    <rect id="dolph-sky" data-region-id="dolph-sky" class="color-region" x="24" y="24" width="752" height="520" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="dolph-sun" data-region-id="dolph-sun" class="color-region" cx="655" cy="130" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dolph-ocean" data-region-id="dolph-ocean" class="color-region" d="M24 535 Q200 495 400 535 T776 535 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dolph-dorsal-fin" data-region-id="dolph-dorsal-fin" class="color-region" d="M355 240 C340 160 422 145 452 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dolph-tail" data-region-id="dolph-tail" class="color-region" d="M158 465 C98 455 62 495 85 540 C125 535 152 518 175 498 C192 528 228 552 262 542 C258 498 225 465 158 465 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dolph-body" data-region-id="dolph-body" class="color-region" d="M162 465 C225 255 445 195 605 295 C655 325 708 355 715 390 C680 412 635 408 602 405 C525 435 335 415 215 488 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="dolph-belly" data-region-id="dolph-belly" class="color-region" d="M295 430 C395 365 515 352 605 388 C515 435 390 432 295 430 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="dolph-flipper" data-region-id="dolph-flipper" class="color-region" cx="475" cy="425" rx="58" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(42 475 425)" />
+    <circle id="dolph-ball" data-region-id="dolph-ball" class="color-region" cx="652" cy="268" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="582" cy="336" r="11" fill="#222222" /><circle cx="578.7" cy="332.7" r="3.52" fill="#FFFFFF" />
+    <path d="M598 376 Q636 392 678 378" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M120 650 Q240 618 360 650 T620 650" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

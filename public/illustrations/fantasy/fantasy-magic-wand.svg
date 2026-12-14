@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A big star magic wand with swirling ribbons and glowing sparkles">
+  <g id="color-regions">
+    <rect id="wand-bg" data-region-id="wand-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="wand-ribbon-left" data-region-id="wand-ribbon-left" class="color-region" d="M375 435 C255 445 205 565 135 585 C155 645 245 625 298 545 C328 502 355 485 385 475 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="wand-ribbon-right" data-region-id="wand-ribbon-right" class="color-region" d="M425 435 C545 445 595 565 665 585 C645 645 555 625 502 545 C472 502 445 485 415 475 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="wand-handle" data-region-id="wand-handle" class="color-region" x="376" y="415" width="48" height="315" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="wand-star" data-region-id="wand-star" class="color-region" points="400,70 454,191 585,205 487,293 515,423 400,357 285,423 313,293 215,205 346,191" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="wand-gem" data-region-id="wand-gem" class="color-region" cx="400" cy="275" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="wand-mini-1" data-region-id="wand-mini-1" class="color-region" points="145,131 159,166 196,168 168,192 177,229 145,209 113,229 122,192 94,168 131,166" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="wand-mini-2" data-region-id="wand-mini-2" class="color-region" points="655,141 669,176 706,178 678,202 687,239 655,219 623,239 632,202 604,178 641,176" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="wand-sparkle-1" data-region-id="wand-sparkle-1" class="color-region" cx="165" cy="375" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="wand-sparkle-2" data-region-id="wand-sparkle-2" class="color-region" cx="640" cy="395" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M376 520 H424 M376 595 H424 M376 670 H424" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

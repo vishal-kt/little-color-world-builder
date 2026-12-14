@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A large smiling daisy flower with six big petals and two leaves">
+  <g id="color-regions">
+    <rect id="flw-sky" data-region-id="flw-sky" class="color-region" x="24" y="24" width="752" height="575" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="flw-grass" data-region-id="flw-grass" class="color-region" d="M24 590 Q400 555 776 590 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="flw-stem" data-region-id="flw-stem" class="color-region" x="380" y="425" width="40" height="265" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="flw-leaf-left" data-region-id="flw-leaf-left" class="color-region" cx="288" cy="558" rx="92" ry="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 288 558)" />
+    <ellipse id="flw-leaf-right" data-region-id="flw-leaf-right" class="color-region" cx="512" cy="558" rx="92" ry="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 512 558)" />
+    <circle id="flw-petal-1" data-region-id="flw-petal-1" class="color-region" cx="400" cy="175" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-petal-2" data-region-id="flw-petal-2" class="color-region" cx="525" cy="248" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-petal-3" data-region-id="flw-petal-3" class="color-region" cx="525" cy="382" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-petal-4" data-region-id="flw-petal-4" class="color-region" cx="400" cy="452" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-petal-5" data-region-id="flw-petal-5" class="color-region" cx="275" cy="382" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-petal-6" data-region-id="flw-petal-6" class="color-region" cx="275" cy="248" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="flw-center" data-region-id="flw-center" class="color-region" cx="400" cy="315" r="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="362" cy="298" r="13" fill="#222222" /><circle cx="358.1" cy="294.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="438" cy="298" r="13" fill="#222222" /><circle cx="434.1" cy="294.1" r="4.16" fill="#FFFFFF" />
+    <path d="M365 345 Q400 376 435 345" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

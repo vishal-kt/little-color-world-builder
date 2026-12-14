@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon pony with a flowing mane and tail">
+  <g id="color-regions">
+    <rect id="horse-sky" data-region-id="horse-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="horse-grass" data-region-id="horse-grass" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="horse-tail" data-region-id="horse-tail" class="color-region" d="M198 430 C115 435 78 515 102 595 C148 585 188 538 212 480 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="horse-leg-1" data-region-id="horse-leg-1" class="color-region" x="250" y="515" width="52" height="162" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="horse-leg-2" data-region-id="horse-leg-2" class="color-region" x="326" y="525" width="52" height="152" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="horse-leg-3" data-region-id="horse-leg-3" class="color-region" x="458" y="525" width="52" height="152" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="horse-leg-4" data-region-id="horse-leg-4" class="color-region" x="528" y="515" width="52" height="162" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="horse-body" data-region-id="horse-body" class="color-region" cx="405" cy="468" rx="178" ry="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="horse-mane" data-region-id="horse-mane" class="color-region" d="M455 215 C395 235 375 310 398 375 L485 370 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="horse-neck" data-region-id="horse-neck" class="color-region" d="M465 390 L488 215 L575 232 L565 420 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="horse-ear" data-region-id="horse-ear" class="color-region" points="505,195 520,120 558,188" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="horse-head" data-region-id="horse-head" class="color-region" cx="585" cy="252" rx="96" ry="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(18 585 252)" />
+    <ellipse id="horse-muzzle" data-region-id="horse-muzzle" class="color-region" cx="652" cy="282" rx="48" ry="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="horse-saddle" data-region-id="horse-saddle" class="color-region" x="335" y="368" width="132" height="74" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="578" cy="232" r="11" fill="#222222" /><circle cx="574.7" cy="228.7" r="3.52" fill="#FFFFFF" />
+    <circle cx="666" cy="274" r="7" fill="#222222" />
+    <path d="M622 304 Q650 320 678 302" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

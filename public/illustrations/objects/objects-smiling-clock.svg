@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A happy retro twin-bell alarm clock with a smiling face and feet">
+  <g id="color-regions">
+    <rect id="clk-bg" data-region-id="clk-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="clk-bell-left" data-region-id="clk-bell-left" class="color-region" cx="225" cy="195" r="78" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="clk-bell-right" data-region-id="clk-bell-right" class="color-region" cx="575" cy="195" r="78" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="clk-foot-left" data-region-id="clk-foot-left" class="color-region" cx="255" cy="675" rx="58" ry="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 255 675)" />
+    <ellipse id="clk-foot-right" data-region-id="clk-foot-right" class="color-region" cx="545" cy="675" rx="58" ry="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 545 675)" />
+    <circle id="clk-frame" data-region-id="clk-frame" class="color-region" cx="400" cy="425" r="245" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="clk-face" data-region-id="clk-face" class="color-region" cx="400" cy="425" r="192" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="clk-cheek-left" data-region-id="clk-cheek-left" class="color-region" cx="298" cy="468" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="clk-cheek-right" data-region-id="clk-cheek-right" class="color-region" cx="502" cy="468" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M400 260 V285 M400 565 V590 M235 425 H260 M540 425 H565" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M400 425 V315 M400 425 L485 455" fill="none" stroke="#222222" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="400" cy="425" r="16" fill="#222222" />
+    <circle cx="345" cy="385" r="12" fill="#222222" /><circle cx="341.4" cy="381.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="455" cy="385" r="12" fill="#222222" /><circle cx="451.4" cy="381.4" r="3.84" fill="#FFFFFF" />
+    <path d="M355 495 Q400 528 445 495" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

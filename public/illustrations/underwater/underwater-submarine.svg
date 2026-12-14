@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly cartoon submarine with three round portholes exploring underwater">
+  <g id="color-regions">
+    <rect id="sub-water" data-region-id="sub-water" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sub-periscope" data-region-id="sub-periscope" class="color-region" d="M385 135 H470 V182 H425 V268 H385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="sub-tower" data-region-id="sub-tower" class="color-region" x="325" y="255" width="155" height="92" rx="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sub-propeller" data-region-id="sub-propeller" class="color-region" d="M105 390 C70 340 135 320 148 388 L148 475 C135 542 70 522 105 472 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="sub-hull" data-region-id="sub-hull" class="color-region" cx="435" cy="432" rx="268" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sub-win-1" data-region-id="sub-win-1" class="color-region" cx="310" cy="432" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sub-win-2" data-region-id="sub-win-2" class="color-region" cx="435" cy="432" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sub-win-3" data-region-id="sub-win-3" class="color-region" cx="560" cy="432" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sub-bubble-1" data-region-id="sub-bubble-1" class="color-region" cx="155" cy="235" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sub-bubble-2" data-region-id="sub-bubble-2" class="color-region" cx="205" cy="145" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M148 432 H168" fill="none" stroke="#222222" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M215 495 Q435 525 655 495" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

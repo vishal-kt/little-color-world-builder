@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A tiny cute baby dinosaur peeking out of a cracked egg shell">
+  <g id="color-regions">
+    <rect id="babydino-sky" data-region-id="babydino-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="babydino-nest" data-region-id="babydino-nest" class="color-region" d="M120 620 Q400 545 680 620 Q655 745 400 745 Q145 745 120 620 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="babydino-plate-1" data-region-id="babydino-plate-1" class="color-region" points="338,162 365,102 396,154" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="babydino-plate-2" data-region-id="babydino-plate-2" class="color-region" points="404,154 438,105 462,165" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="babydino-head" data-region-id="babydino-head" class="color-region" cx="400" cy="265" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="babydino-body" data-region-id="babydino-body" class="color-region" cx="400" cy="430" rx="118" ry="105" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="babydino-left-hand" data-region-id="babydino-left-hand" class="color-region" cx="284" cy="410" rx="42" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-22 284 410)" />
+    <ellipse id="babydino-right-hand" data-region-id="babydino-right-hand" class="color-region" cx="516" cy="410" rx="42" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(22 516 410)" />
+    <path id="babydino-shell-bottom" data-region-id="babydino-shell-bottom" class="color-region" d="M222 455 L285 498 L345 452 L400 502 L455 452 L515 498 L578 455 C578 605 505 685 400 685 C295 685 222 605 222 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="babydino-shell-spot-1" data-region-id="babydino-shell-spot-1" class="color-region" cx="325" cy="578" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="babydino-shell-spot-2" data-region-id="babydino-shell-spot-2" class="color-region" cx="472" cy="592" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="354" cy="255" r="13" fill="#222222" /><circle cx="350.1" cy="251.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="446" cy="255" r="13" fill="#222222" /><circle cx="442.1" cy="251.1" r="4.16" fill="#FFFFFF" />
+    <path d="M364 308 Q400 336 436 308" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M205 655 Q400 695 595 655" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A large striped beach ball with a center button on sunny sand">
+  <g id="color-regions">
+    <rect id="ball-sky" data-region-id="ball-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="ball-sand" data-region-id="ball-sand" class="color-region" d="M24 575 Q400 540 776 575 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-1" data-region-id="ball-panel-1" class="color-region" d="M400 135 A245 245 0 0 1 612 258 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-2" data-region-id="ball-panel-2" class="color-region" d="M612 258 A245 245 0 0 1 612 502 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-3" data-region-id="ball-panel-3" class="color-region" d="M612 502 A245 245 0 0 1 400 625 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-4" data-region-id="ball-panel-4" class="color-region" d="M400 625 A245 245 0 0 1 188 502 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-5" data-region-id="ball-panel-5" class="color-region" d="M188 502 A245 245 0 0 1 188 258 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ball-panel-6" data-region-id="ball-panel-6" class="color-region" d="M188 258 A245 245 0 0 1 400 135 L400 380 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="ball-center" data-region-id="ball-center" class="color-region" cx="400" cy="380" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M125 675 Q265 655 400 675 T675 675" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

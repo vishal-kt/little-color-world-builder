@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A six-band arched rainbow between two smiling clouds">
+  <g id="color-regions">
+    <rect id="rbow-sky" data-region-id="rbow-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rbow-band-1" data-region-id="rbow-band-1" class="color-region" d="M82 545 A318 318 0 0 1 718 545 L668 545 A268 268 0 0 0 132 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-band-2" data-region-id="rbow-band-2" class="color-region" d="M132 545 A268 268 0 0 1 668 545 L618 545 A218 218 0 0 0 182 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-band-3" data-region-id="rbow-band-3" class="color-region" d="M182 545 A218 218 0 0 1 618 545 L568 545 A168 168 0 0 0 232 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-band-4" data-region-id="rbow-band-4" class="color-region" d="M232 545 A168 168 0 0 1 568 545 L518 545 A118 118 0 0 0 282 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-band-5" data-region-id="rbow-band-5" class="color-region" d="M282 545 A118 118 0 0 1 518 545 L468 545 A68 68 0 0 0 332 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-cloud-left" data-region-id="rbow-cloud-left" class="color-region" d="M95 628 C58 628 38 602 42 568 C48 538 72 518 102 518 C118 485 155 468 195 478 C228 488 252 515 258 548 C288 555 305 578 302 605 C298 620 278 628 255 628 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbow-cloud-right" data-region-id="rbow-cloud-right" class="color-region" d="M545 628 C515 628 498 612 498 588 C498 565 515 548 538 545 C548 505 588 475 632 478 C675 482 708 512 715 548 C742 555 758 575 755 602 C752 620 735 628 708 628 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="148" cy="565" r="10" fill="#222222" /><circle cx="145" cy="562" r="3.2" fill="#FFFFFF" />
+    <circle cx="202" cy="565" r="10" fill="#222222" /><circle cx="199" cy="562" r="3.2" fill="#FFFFFF" />
+    <path d="M155 595 Q175 610 195 595" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" />
+    <circle cx="598" cy="565" r="10" fill="#222222" /><circle cx="595" cy="562" r="3.2" fill="#FFFFFF" />
+    <circle cx="652" cy="565" r="10" fill="#222222" /><circle cx="649" cy="562" r="3.2" fill="#FFFFFF" />
+    <path d="M605 595 Q625 610 645 595" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>

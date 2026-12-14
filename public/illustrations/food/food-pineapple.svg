@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cool smiling pineapple wearing big sunglasses with a spiky leafy crown">
+  <g id="color-regions">
+    <rect id="pine-bg" data-region-id="pine-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="pine-leaf-left" data-region-id="pine-leaf-left" class="color-region" d="M365 268 C265 205 225 135 255 95 C325 125 365 185 388 265 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="pine-leaf-center" data-region-id="pine-leaf-center" class="color-region" d="M355 268 C345 145 375 72 400 58 C425 72 455 145 445 268 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="pine-leaf-right" data-region-id="pine-leaf-right" class="color-region" d="M435 268 C535 205 575 135 545 95 C475 125 435 185 412 265 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="pine-body" data-region-id="pine-body" class="color-region" cx="400" cy="495" rx="185" ry="228" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pine-glasses-left" data-region-id="pine-glasses-left" class="color-region" x="268" y="405" width="118" height="78" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="pine-glasses-right" data-region-id="pine-glasses-right" class="color-region" x="414" y="405" width="118" height="78" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M386 435 H414" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M348 535 Q400 575 452 535" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" />
+    <path d="M255 365 L525 635 M235 485 L435 695 M345 295 L565 515" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M545 365 L275 635 M565 485 L365 695 M455 295 L235 515" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

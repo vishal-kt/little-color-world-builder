@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A happy unicorn with a spiral horn, flowing mane, and stars">
+  <g id="color-regions">
+    <rect id="uni-sky" data-region-id="uni-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="uni-meadow" data-region-id="uni-meadow" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="uni-tail" data-region-id="uni-tail" class="color-region" d="M185 452 C95 462 72 548 118 625 C165 605 198 552 212 492 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="uni-leg-1" data-region-id="uni-leg-1" class="color-region" x="238" y="520" width="54" height="156" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="uni-leg-2" data-region-id="uni-leg-2" class="color-region" x="320" y="530" width="54" height="146" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="uni-leg-3" data-region-id="uni-leg-3" class="color-region" x="452" y="530" width="54" height="146" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="uni-leg-4" data-region-id="uni-leg-4" class="color-region" x="526" y="520" width="54" height="156" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="uni-body" data-region-id="uni-body" class="color-region" cx="398" cy="472" rx="182" ry="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="uni-mane" data-region-id="uni-mane" class="color-region" d="M455 215 C382 225 362 308 392 385 L495 365 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="uni-neck" data-region-id="uni-neck" class="color-region" d="M468 395 L498 215 L582 232 L565 425 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="uni-horn" data-region-id="uni-horn" class="color-region" points="575,188 665,78 615,215" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="uni-head" data-region-id="uni-head" class="color-region" cx="595" cy="265" rx="96" ry="66" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(16 595 265)" />
+    <polygon id="uni-star" data-region-id="uni-star" class="color-region" points="165,103 181,142 224,146 192,174 201,215 165,193 129,215 138,174 106,146 149,142" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="588" cy="246" r="11" fill="#222222" /><circle cx="584.7" cy="242.7" r="3.52" fill="#FFFFFF" />
+    <path d="M622 298 Q652 314 678 294" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M595 162 L626 175 M614 134 L638 144" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

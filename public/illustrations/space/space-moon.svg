@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly smiling crescent moon wearing a nightcap surrounded by stars">
+  <g id="color-regions">
+    <rect id="moon-space" data-region-id="moon-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="moon-crescent" data-region-id="moon-crescent" class="color-region" d="M455 125 C255 125 145 275 165 448 C188 618 355 712 525 655 C395 628 325 512 342 385 C358 265 422 185 515 148 C495 132 475 125 455 125 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="moon-cap" data-region-id="moon-cap" class="color-region" d="M335 162 C385 68 518 75 568 155 L465 188 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="moon-pom" data-region-id="moon-pom" class="color-region" cx="585" cy="165" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="moon-star-1" data-region-id="moon-star-1" class="color-region" points="575,261 591,302 636,305 602,334 613,377 575,353 537,377 548,334 514,305 559,302" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="moon-star-2" data-region-id="moon-star-2" class="color-region" points="525,453 539,486 574,489 548,512 556,547 525,529 494,547 502,512 476,489 511,486" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="moon-star-3" data-region-id="moon-star-3" class="color-region" points="655,411 667,439 697,441 674,461 681,491 655,475 629,491 636,461 613,441 643,439" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="moon-crater-1" data-region-id="moon-crater-1" class="color-region" cx="238" cy="455" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="moon-crater-2" data-region-id="moon-crater-2" class="color-region" cx="292" cy="565" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M255 345 Q278 362 302 345" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M252 398 Q288 422 322 392" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful striped fish swimming with bubbles and seaweed">
+  <g id="color-regions">
+    <rect id="fish-water" data-region-id="fish-water" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="fish-sand" data-region-id="fish-sand" class="color-region" d="M24 645 Q400 595 776 645 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fish-top-fin" data-region-id="fish-top-fin" class="color-region" d="M315 268 C365 162 475 170 495 275 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fish-bottom-fin" data-region-id="fish-bottom-fin" class="color-region" d="M340 508 C375 588 455 588 475 508 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fish-tail" data-region-id="fish-tail" class="color-region" d="M220 390 L92 275 C72 345 72 435 92 505 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="fish-body" data-region-id="fish-body" class="color-region" cx="425" cy="390" rx="215" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="fish-stripe-1" data-region-id="fish-stripe-1" class="color-region" d="M335 268 C362 340 362 440 335 512 L392 522 C418 445 418 335 392 258 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fish-stripe-2" data-region-id="fish-stripe-2" class="color-region" d="M455 258 C482 335 482 445 455 522 L508 514 C534 440 534 340 508 266 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="fish-bubble-1" data-region-id="fish-bubble-1" class="color-region" cx="670" cy="245" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="fish-bubble-2" data-region-id="fish-bubble-2" class="color-region" cx="640" cy="155" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="565" cy="355" r="14" fill="#222222" /><circle cx="560.8" cy="350.8" r="4.48" fill="#FFFFFF" />
+    <path d="M555 422 Q595 444 628 415" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M120 670 C105 615 135 570 115 515 M670 675 C690 620 660 570 685 525" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

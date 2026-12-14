@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A stitched plush teddy bear wearing a cute bow tie">
+  <g id="color-regions">
+    <rect id="teddy-bg" data-region-id="teddy-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="teddy-ear-left" data-region-id="teddy-ear-left" class="color-region" cx="268" cy="165" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="teddy-ear-right" data-region-id="teddy-ear-right" class="color-region" cx="532" cy="165" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="teddy-arm-left" data-region-id="teddy-arm-left" class="color-region" cx="235" cy="455" rx="62" ry="84" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(32 235 455)" />
+    <ellipse id="teddy-arm-right" data-region-id="teddy-arm-right" class="color-region" cx="565" cy="455" rx="62" ry="84" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-32 565 455)" />
+    <ellipse id="teddy-body" data-region-id="teddy-body" class="color-region" cx="400" cy="505" rx="152" ry="158" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="teddy-belly" data-region-id="teddy-belly" class="color-region" cx="400" cy="522" rx="88" ry="98" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="teddy-foot-left" data-region-id="teddy-foot-left" class="color-region" cx="292" cy="655" rx="76" ry="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="teddy-foot-right" data-region-id="teddy-foot-right" class="color-region" cx="508" cy="655" rx="76" ry="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="teddy-head" data-region-id="teddy-head" class="color-region" cx="400" cy="268" r="132" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="teddy-muzzle" data-region-id="teddy-muzzle" class="color-region" cx="400" cy="315" rx="62" ry="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="teddy-bow-left" data-region-id="teddy-bow-left" class="color-region" points="400,395 322,362 322,432" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="teddy-bow-right" data-region-id="teddy-bow-right" class="color-region" points="400,395 478,362 478,432" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="teddy-bow-knot" data-region-id="teddy-bow-knot" class="color-region" cx="400" cy="396" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="350" cy="248" r="14" fill="#222222" /><circle cx="345.8" cy="243.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="450" cy="248" r="14" fill="#222222" /><circle cx="445.8" cy="243.8" r="4.48" fill="#FFFFFF" />
+    <ellipse cx="400" cy="296" rx="22" ry="15" fill="#222222" />
+    <path d="M400 311 V332 M375 334 Q400 356 425 334" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M385 455 V585" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

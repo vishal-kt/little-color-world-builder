@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A tall friendly spotted giraffe nibbling leaves near a tree">
+  <g id="color-regions">
+    <rect id="giraffe-sky" data-region-id="giraffe-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="giraffe-grass" data-region-id="giraffe-grass" class="color-region" d="M24 580 Q400 540 776 580 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="giraffe-leg-1" data-region-id="giraffe-leg-1" class="color-region" x="260" y="510" width="44" height="185" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="giraffe-leg-2" data-region-id="giraffe-leg-2" class="color-region" x="322" y="518" width="44" height="182" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="giraffe-leg-3" data-region-id="giraffe-leg-3" class="color-region" x="452" y="518" width="44" height="182" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="giraffe-leg-4" data-region-id="giraffe-leg-4" class="color-region" x="514" y="510" width="44" height="185" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="giraffe-body" data-region-id="giraffe-body" class="color-region" cx="405" cy="485" rx="162" ry="92" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="giraffe-neck" data-region-id="giraffe-neck" class="color-region" d="M275 435 L335 200 L410 212 L372 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="giraffe-spot-1" data-region-id="giraffe-spot-1" class="color-region" cx="352" cy="480" r="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="giraffe-spot-2" data-region-id="giraffe-spot-2" class="color-region" cx="445" cy="468" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="giraffe-spot-3" data-region-id="giraffe-spot-3" class="color-region" cx="508" cy="502" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="giraffe-spot-4" data-region-id="giraffe-spot-4" class="color-region" cx="344" cy="335" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="giraffe-ear-left" data-region-id="giraffe-ear-left" class="color-region" cx="284" cy="162" rx="34" ry="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-20 284 162)" />
+    <ellipse id="giraffe-ear-right" data-region-id="giraffe-ear-right" class="color-region" cx="435" cy="162" rx="34" ry="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(20 435 162)" />
+    <ellipse id="giraffe-head" data-region-id="giraffe-head" class="color-region" cx="360" cy="185" rx="76" ry="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="giraffe-tree-leaves" data-region-id="giraffe-tree-leaves" class="color-region" cx="645" cy="200" r="110" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M332 126 V95 M388 126 V95" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="332" cy="88" r="12" fill="#222222" />
+    <circle cx="388" cy="88" r="12" fill="#222222" />
+    <circle cx="334" cy="175" r="10" fill="#222222" /><circle cx="331" cy="172" r="3.2" fill="#FFFFFF" />
+    <circle cx="386" cy="175" r="10" fill="#222222" /><circle cx="383" cy="172" r="3.2" fill="#FFFFFF" />
+    <path d="M334 212 Q360 232 386 212" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M565 468 C615 480 635 535 612 575" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M645 310 V575" fill="none" stroke="#222222" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

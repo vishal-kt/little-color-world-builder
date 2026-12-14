@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cute bunny with tall ears holding a carrot in a meadow">
+  <g id="color-regions">
+    <rect id="rabbit-sky" data-region-id="rabbit-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rabbit-meadow" data-region-id="rabbit-meadow" class="color-region" d="M24 560 Q400 515 776 560 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="rabbit-tail" data-region-id="rabbit-tail" class="color-region" cx="535" cy="575" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="rabbit-left-ear" data-region-id="rabbit-left-ear" class="color-region" cx="330" cy="165" rx="42" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-12 330 165)" />
+    <ellipse id="rabbit-right-ear" data-region-id="rabbit-right-ear" class="color-region" cx="468" cy="165" rx="42" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(12 468 165)" />
+    <ellipse id="rabbit-body" data-region-id="rabbit-body" class="color-region" cx="400" cy="520" rx="138" ry="148" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="rabbit-belly" data-region-id="rabbit-belly" class="color-region" cx="400" cy="540" rx="80" ry="96" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="rabbit-left-foot" data-region-id="rabbit-left-foot" class="color-region" cx="315" cy="660" rx="62" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="rabbit-right-foot" data-region-id="rabbit-right-foot" class="color-region" cx="485" cy="660" rx="62" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="rabbit-head" data-region-id="rabbit-head" class="color-region" cx="400" cy="325" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rabbit-carrot" data-region-id="rabbit-carrot" class="color-region" d="M145 505 L240 530 L175 685 Q162 708 148 680 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rabbit-carrot-leaf" data-region-id="rabbit-carrot-leaf" class="color-region" d="M158 508 C135 452 175 432 192 475 C210 434 248 455 224 522 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="354" cy="312" r="12" fill="#222222" /><circle cx="350.4" cy="308.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="446" cy="312" r="12" fill="#222222" /><circle cx="442.4" cy="308.4" r="3.84" fill="#FFFFFF" />
+    <ellipse cx="400" cy="342" rx="16" ry="11" fill="#222222" />
+    <path d="M400 353 V368 M400 368 Q382 384 364 374 M400 368 Q418 384 436 374" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M292 344 L340 348 M290 366 L338 364 M508 344 L460 348 M510 366 L462 364" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M162 555 L212 566 M156 595 L198 605 M152 635 L184 642" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

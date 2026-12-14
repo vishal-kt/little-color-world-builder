@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly stegosaurus dinosaur with big diamond plates along its back">
+  <g id="color-regions">
+    <rect id="stego-sky" data-region-id="stego-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="stego-ground" data-region-id="stego-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="stego-plate-1" data-region-id="stego-plate-1" class="color-region" points="265,375 295,280 345,355" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stego-plate-2" data-region-id="stego-plate-2" class="color-region" points="342,350 385,235 432,345" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stego-plate-3" data-region-id="stego-plate-3" class="color-region" points="430,348 480,255 520,368" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stego-plate-4" data-region-id="stego-plate-4" class="color-region" points="512,375 562,302 585,412" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="stego-tail" data-region-id="stego-tail" class="color-region" d="M218 485 C135 505 80 465 65 420 C115 442 162 442 225 430 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="stego-leg-1" data-region-id="stego-leg-1" class="color-region" x="250" y="520" width="62" height="145" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="stego-leg-2" data-region-id="stego-leg-2" class="color-region" x="355" y="525" width="62" height="140" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="stego-leg-3" data-region-id="stego-leg-3" class="color-region" x="485" y="520" width="62" height="145" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="stego-body" data-region-id="stego-body" class="color-region" d="M205 510 C205 320 595 320 595 510 C595 555 205 555 205 510 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="stego-head" data-region-id="stego-head" class="color-region" cx="662" cy="475" rx="76" ry="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="stego-spot" data-region-id="stego-spot" class="color-region" cx="385" cy="455" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="678" cy="464" r="11" fill="#222222" /><circle cx="674.7" cy="460.7" r="3.52" fill="#FFFFFF" />
+    <path d="M648 496 Q682 514 712 494" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M98 430 L74 390 M128 438 L112 396" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

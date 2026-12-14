@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon planet Earth with continents and little moon">
+  <g id="color-regions">
+    <rect id="earth-space" data-region-id="earth-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="earth-ocean" data-region-id="earth-ocean" class="color-region" cx="400" cy="415" r="245" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="earth-land-1" data-region-id="earth-land-1" class="color-region" d="M225 275 C275 235 352 248 368 308 C382 358 325 405 275 395 C215 382 188 325 225 275 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="earth-land-2" data-region-id="earth-land-2" class="color-region" d="M455 245 C525 225 605 278 605 355 C605 415 538 432 492 405 C445 375 415 272 455 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="earth-land-3" data-region-id="earth-land-3" class="color-region" d="M320 495 C385 468 485 485 505 552 C518 598 445 638 372 628 C302 618 275 528 320 495 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="earth-moon" data-region-id="earth-moon" class="color-region" cx="662" cy="155" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="earth-star-1" data-region-id="earth-star-1" class="color-region" points="140,103 154,136 189,139 163,162 171,197 140,179 109,197 117,162 91,139 126,136" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="earth-star-2" data-region-id="earth-star-2" class="color-region" points="145,611 157,639 187,641 164,661 171,691 145,675 119,691 126,661 103,641 133,639" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="348" cy="405" r="14" fill="#222222" /><circle cx="343.8" cy="400.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="452" cy="405" r="14" fill="#222222" /><circle cx="447.8" cy="400.8" r="4.48" fill="#FFFFFF" />
+    <path d="M356 455 Q400 488 444 455" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

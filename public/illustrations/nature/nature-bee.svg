@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful striped bumblebee buzzing near a little flower">
+  <g id="color-regions">
+    <rect id="bee-sky" data-region-id="bee-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bee-wing-left" data-region-id="bee-wing-left" class="color-region" cx="345" cy="255" rx="76" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 345 255)" />
+    <ellipse id="bee-wing-right" data-region-id="bee-wing-right" class="color-region" cx="485" cy="255" rx="76" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 485 255)" />
+    <ellipse id="bee-body" data-region-id="bee-body" class="color-region" cx="435" cy="465" rx="198" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bee-stripe-1" data-region-id="bee-stripe-1" class="color-region" d="M345 342 C372 415 372 515 345 588 L405 600 C432 522 432 408 405 330 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="bee-stripe-2" data-region-id="bee-stripe-2" class="color-region" d="M468 332 C495 408 495 522 468 598 L525 585 C552 512 552 418 525 345 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="bee-head" data-region-id="bee-head" class="color-region" cx="235" cy="445" r="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bee-flower" data-region-id="bee-flower" class="color-region" cx="148" cy="668" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M195 345 C175 288 135 285 128 312 M255 340 C268 282 308 282 315 312" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="128" cy="312" r="12" fill="#222222" />
+    <circle cx="315" cy="312" r="12" fill="#222222" />
+    <circle cx="198" cy="428" r="13" fill="#222222" /><circle cx="194.1" cy="424.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="268" cy="428" r="13" fill="#222222" /><circle cx="264.1" cy="424.1" r="4.16" fill="#FFFFFF" />
+    <path d="M202 478 Q235 504 268 478" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <polygon points="628,448 678,465 628,482" fill="#222222" />
+    <circle cx="148" cy="668" r="16" fill="#222222" />
+  </g>
+</svg>

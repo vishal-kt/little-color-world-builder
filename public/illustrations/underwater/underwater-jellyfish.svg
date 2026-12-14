@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A happy cartoon jellyfish floating gently through bubbles">
+  <g id="color-regions">
+    <rect id="jelly-water" data-region-id="jelly-water" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="jelly-tentacle-1" data-region-id="jelly-tentacle-1" class="color-region" d="M228 385 C190 475 245 555 205 660 C235 675 268 658 265 622 C288 538 258 468 278 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="jelly-tentacle-2" data-region-id="jelly-tentacle-2" class="color-region" d="M325 395 C300 495 352 575 325 695 C355 705 382 688 378 650 C395 558 362 485 378 395 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="jelly-tentacle-3" data-region-id="jelly-tentacle-3" class="color-region" d="M422 395 C448 495 395 575 422 695 C452 705 478 688 475 650 C458 558 492 485 475 395 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="jelly-tentacle-4" data-region-id="jelly-tentacle-4" class="color-region" d="M522 385 C560 475 505 555 545 660 C575 675 602 655 595 622 C568 542 595 468 572 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="jelly-dome" data-region-id="jelly-dome" class="color-region" d="M175 385 C175 160 625 160 625 385 C565 425 485 375 400 412 C315 375 235 425 175 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="jelly-spot-1" data-region-id="jelly-spot-1" class="color-region" cx="288" cy="255" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="jelly-spot-2" data-region-id="jelly-spot-2" class="color-region" cx="415" cy="205" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="jelly-spot-3" data-region-id="jelly-spot-3" class="color-region" cx="525" cy="260" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="jelly-bubble" data-region-id="jelly-bubble" class="color-region" cx="675" cy="165" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="345" cy="315" r="13" fill="#222222" /><circle cx="341.1" cy="311.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="455" cy="315" r="13" fill="#222222" /><circle cx="451.1" cy="311.1" r="4.16" fill="#FFFFFF" />
+    <path d="M362 355 Q400 382 438 355" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

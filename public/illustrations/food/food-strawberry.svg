@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A plump cartoon strawberry with leafy crown and little seeds">
+  <g id="color-regions">
+    <rect id="straw-bg" data-region-id="straw-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="straw-body" data-region-id="straw-body" class="color-region" d="M205 268 C175 435 285 695 400 708 C515 695 625 435 595 268 C535 215 265 215 205 268 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="straw-leaf-left" data-region-id="straw-leaf-left" class="color-region" d="M400 228 C325 145 205 175 182 262 C255 288 338 275 400 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="straw-leaf-mid" data-region-id="straw-leaf-mid" class="color-region" d="M400 238 C355 155 445 155 400 238 L342 135 C375 95 425 95 458 135 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="straw-leaf-right" data-region-id="straw-leaf-right" class="color-region" d="M400 228 C475 145 595 175 618 262 C545 288 462 275 400 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="straw-seed-1" data-region-id="straw-seed-1" class="color-region" cx="278" cy="365" rx="18" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="straw-seed-2" data-region-id="straw-seed-2" class="color-region" cx="522" cy="365" rx="18" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="straw-seed-3" data-region-id="straw-seed-3" class="color-region" cx="302" cy="525" rx="18" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="straw-seed-4" data-region-id="straw-seed-4" class="color-region" cx="498" cy="525" rx="18" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="straw-seed-5" data-region-id="straw-seed-5" class="color-region" cx="400" cy="612" rx="18" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="348" cy="415" r="14" fill="#222222" /><circle cx="343.8" cy="410.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="452" cy="415" r="14" fill="#222222" /><circle cx="447.8" cy="410.8" r="4.48" fill="#FFFFFF" />
+    <path d="M355 468 Q400 504 445 468" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+  </g>
+</svg>

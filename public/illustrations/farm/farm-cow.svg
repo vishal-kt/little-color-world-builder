@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly cartoon spotted cow with a cowbell in a pasture">
+  <g id="color-regions">
+    <rect id="cow-sky" data-region-id="cow-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="cow-pasture" data-region-id="cow-pasture" class="color-region" d="M24 555 Q400 515 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="cow-leg-1" data-region-id="cow-leg-1" class="color-region" x="265" y="520" width="56" height="148" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="cow-leg-2" data-region-id="cow-leg-2" class="color-region" x="350" y="530" width="56" height="138" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="cow-leg-3" data-region-id="cow-leg-3" class="color-region" x="460" y="530" width="56" height="138" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="cow-leg-4" data-region-id="cow-leg-4" class="color-region" x="535" y="520" width="56" height="148" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cow-body" data-region-id="cow-body" class="color-region" cx="435" cy="462" rx="185" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cow-spot-1" data-region-id="cow-spot-1" class="color-region" cx="425" cy="435" r="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cow-spot-2" data-region-id="cow-spot-2" class="color-region" cx="535" cy="475" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cow-left-ear" data-region-id="cow-left-ear" class="color-region" cx="175" cy="248" rx="48" ry="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-18 175 248)" />
+    <ellipse id="cow-right-ear" data-region-id="cow-right-ear" class="color-region" cx="375" cy="248" rx="48" ry="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(18 375 248)" />
+    <circle id="cow-head" data-region-id="cow-head" class="color-region" cx="275" cy="315" r="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="cow-snout" data-region-id="cow-snout" class="color-region" cx="275" cy="372" rx="88" ry="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cow-bell" data-region-id="cow-bell" class="color-region" cx="275" cy="465" r="30" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M220 218 C202 185 218 162 242 182 M330 218 C348 185 332 162 308 182" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="236" cy="295" r="12" fill="#222222" /><circle cx="232.4" cy="291.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="314" cy="295" r="12" fill="#222222" /><circle cx="310.4" cy="291.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="246" cy="365" r="9" fill="#222222" />
+    <circle cx="304" cy="365" r="9" fill="#222222" />
+    <path d="M245 396 Q275 415 305 396" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M620 455 Q668 480 658 540" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

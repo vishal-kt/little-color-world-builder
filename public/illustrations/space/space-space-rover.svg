@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful six-wheel moon rover with a radar dish exploring craters">
+  <g id="color-regions">
+    <rect id="rover-space" data-region-id="rover-space" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rover-surface" data-region-id="rover-surface" class="color-region" d="M24 560 Q400 515 776 560 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="rover-earth" data-region-id="rover-earth" class="color-region" cx="142" cy="135" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rover-dish" data-region-id="rover-dish" class="color-region" d="M495 168 C585 155 635 235 582 308 L495 245 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="rover-camera" data-region-id="rover-camera" class="color-region" x="255" y="220" width="128" height="86" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="rover-lens" data-region-id="rover-lens" class="color-region" cx="318" cy="263" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="rover-chassis" data-region-id="rover-chassis" class="color-region" x="195" y="365" width="410" height="165" rx="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="rover-panel" data-region-id="rover-panel" class="color-region" x="248" y="405" width="185" height="85" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="rover-wheel-1" data-region-id="rover-wheel-1" class="color-region" cx="235" cy="558" r="66" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="rover-wheel-2" data-region-id="rover-wheel-2" class="color-region" cx="400" cy="568" r="66" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="rover-wheel-3" data-region-id="rover-wheel-3" class="color-region" cx="565" cy="558" r="66" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M318 306 V365 M515 268 V365" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="235" cy="558" r="22" fill="#222222" />
+    <circle cx="400" cy="568" r="22" fill="#222222" />
+    <circle cx="565" cy="558" r="22" fill="#222222" />
+    <path d="M525 675 Q595 655 665 675" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

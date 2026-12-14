@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling cartoon T-Rex dinosaur standing in a sunny prehistoric valley">
+  <g id="color-regions">
+    <rect id="trex-sky" data-region-id="trex-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="trex-ground" data-region-id="trex-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="trex-sun" data-region-id="trex-sun" class="color-region" cx="135" cy="130" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="trex-tail" data-region-id="trex-tail" class="color-region" d="M260 470 C165 485 110 440 85 385 C135 415 190 422 270 402 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="trex-back-leg" data-region-id="trex-back-leg" class="color-region" x="298" y="530" width="74" height="148" rx="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="trex-front-leg" data-region-id="trex-front-leg" class="color-region" x="415" y="530" width="74" height="148" rx="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="trex-body" data-region-id="trex-body" class="color-region" cx="385" cy="455" rx="136" ry="138" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="trex-belly" data-region-id="trex-belly" class="color-region" cx="430" cy="480" rx="72" ry="95" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="trex-arm" data-region-id="trex-arm" class="color-region" d="M492 435 C540 432 562 458 540 478 C520 492 492 478 482 465 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="trex-head" data-region-id="trex-head" class="color-region" d="M360 155 C360 112 548 110 595 162 C632 204 615 288 552 298 L455 302 L455 352 L352 342 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="trex-spike-1" data-region-id="trex-spike-1" class="color-region" points="345,195 302,218 348,242" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="trex-spike-2" data-region-id="trex-spike-2" class="color-region" points="334,262 292,285 338,310" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="trex-spike-3" data-region-id="trex-spike-3" class="color-region" points="315,332 272,355 320,382" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="480" cy="195" r="14" fill="#222222" /><circle cx="475.8" cy="190.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="575" cy="192" r="7" fill="#222222" />
+    <path d="M475 255 Q535 282 590 252" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M510 264 L520 282 L532 266 M548 264 L558 282 L570 262" fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

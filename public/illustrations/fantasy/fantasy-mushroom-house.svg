@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A storybook mushroom cottage with round windows, chimney, and spotted cap">
+  <g id="color-regions">
+    <rect id="mhouse-sky" data-region-id="mhouse-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mhouse-grass" data-region-id="mhouse-grass" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="mhouse-chimney" data-region-id="mhouse-chimney" class="color-region" x="525" y="138" width="66" height="132" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mhouse-stem" data-region-id="mhouse-stem" class="color-region" d="M242 385 H558 C578 515 588 615 568 655 H232 C212 615 222 515 242 385 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="mhouse-cap" data-region-id="mhouse-cap" class="color-region" d="M105 405 C105 145 695 145 695 405 C565 445 235 445 105 405 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="mhouse-spot-1" data-region-id="mhouse-spot-1" class="color-region" cx="245" cy="295" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="mhouse-spot-2" data-region-id="mhouse-spot-2" class="color-region" cx="415" cy="232" r="56" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="mhouse-spot-3" data-region-id="mhouse-spot-3" class="color-region" cx="565" cy="305" r="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="mhouse-door" data-region-id="mhouse-door" class="color-region" d="M340 655 V518 A60 60 0 0 1 460 518 V655 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="mhouse-win-left" data-region-id="mhouse-win-left" class="color-region" cx="282" cy="520" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="mhouse-win-right" data-region-id="mhouse-win-right" class="color-region" cx="518" cy="520" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="432" cy="592" r="9" fill="#222222" />
+    <path d="M282 482 V558 M244 520 H320 M518 482 V558 M480 520 H556" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

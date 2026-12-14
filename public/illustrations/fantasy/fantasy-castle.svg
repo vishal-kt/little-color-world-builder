@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A magical fairytale castle with tall towers, flags, and a big wooden gate">
+  <g id="color-regions">
+    <rect id="castle-sky" data-region-id="castle-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="castle-hill" data-region-id="castle-hill" class="color-region" d="M24 580 Q400 535 776 580 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="castle-left-tower" data-region-id="castle-left-tower" class="color-region" x="135" y="310" width="120" height="320" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="castle-right-tower" data-region-id="castle-right-tower" class="color-region" x="545" y="310" width="120" height="320" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="castle-center-tower" data-region-id="castle-center-tower" class="color-region" x="325" y="220" width="150" height="180" rx="12" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="castle-roof-left" data-region-id="castle-roof-left" class="color-region" points="112,310 195,165 278,310" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="castle-roof-right" data-region-id="castle-roof-right" class="color-region" points="522,310 605,165 688,310" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="castle-roof-center" data-region-id="castle-roof-center" class="color-region" points="302,220 400,85 498,220" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="castle-flag" data-region-id="castle-flag" class="color-region" points="400,52 478,74 400,96" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="castle-main-wall" data-region-id="castle-main-wall" class="color-region" x="235" y="380" width="330" height="250" rx="10" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="castle-gate" data-region-id="castle-gate" class="color-region" d="M335 630 V505 A65 65 0 0 1 465 505 V630 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="castle-window" data-region-id="castle-window" class="color-region" cx="400" cy="305" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M400 440 V630" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M165 365 H225 M165 445 H225 M575 365 H635 M575 445 H635" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

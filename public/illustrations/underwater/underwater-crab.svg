@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling cartoon crab with big claws on a sandy beach">
+  <g id="color-regions">
+    <rect id="crab-sky" data-region-id="crab-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="crab-sand" data-region-id="crab-sand" class="color-region" d="M24 555 Q400 515 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="crab-left-claw" data-region-id="crab-left-claw" class="color-region" d="M145 275 C115 205 182 155 245 200 L205 250 L255 258 C248 320 172 342 145 275 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="crab-right-claw" data-region-id="crab-right-claw" class="color-region" d="M655 275 C685 205 618 155 555 200 L595 250 L545 258 C552 320 628 342 655 275 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="crab-left-arm" data-region-id="crab-left-arm" class="color-region" x="185" y="315" width="52" height="108" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-30 211 369)" />
+    <rect id="crab-right-arm" data-region-id="crab-right-arm" class="color-region" x="563" y="315" width="52" height="108" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(30 589 369)" />
+    <ellipse id="crab-body" data-region-id="crab-body" class="color-region" cx="400" cy="475" rx="185" ry="128" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="crab-left-eye" data-region-id="crab-left-eye" class="color-region" cx="340" cy="305" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="crab-right-eye" data-region-id="crab-right-eye" class="color-region" cx="460" cy="305" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="crab-shell-stripe" data-region-id="crab-shell-stripe" class="color-region" cx="400" cy="505" rx="112" ry="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M348 338 L362 375 M452 338 L438 375" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="340" cy="305" r="14" fill="#222222" />
+    <circle cx="460" cy="305" r="14" fill="#222222" />
+    <path d="M348 455 Q400 492 452 455" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M225 515 L142 565 M238 552 L162 622 M272 582 L225 655" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M575 515 L658 565 M562 552 L638 622 M528 582 L575 655" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

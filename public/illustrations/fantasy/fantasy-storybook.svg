@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="An open magical storybook with floating stars, moon, and heart">
+  <g id="color-regions">
+    <rect id="book-bg" data-region-id="book-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="book-cover" data-region-id="book-cover" class="color-region" d="M85 450 L400 505 L715 450 L735 668 L400 715 L65 668 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="book-page-left" data-region-id="book-page-left" class="color-region" d="M105 425 C205 395 325 405 400 468 V665 C325 605 205 595 105 625 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="book-page-right" data-region-id="book-page-right" class="color-region" d="M695 425 C595 395 475 405 400 468 V665 C475 605 595 595 695 625 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="book-star-big" data-region-id="book-star-big" class="color-region" points="400,110 428,176 500,183 446,230 462,300 400,263 338,300 354,230 300,183 372,176" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="book-heart" data-region-id="book-heart" class="color-region" d="M225 255 C202 218 148 238 168 282 L225 335 L282 282 C302 238 248 218 225 255 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="book-moon" data-region-id="book-moon" class="color-region" cx="585" cy="255" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="book-bookmark" data-region-id="book-bookmark" class="color-region" x="380" y="468" width="40" height="225" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M155 485 Q255 468 345 505 M155 545 Q255 528 345 565" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M455 505 Q545 468 645 485 M455 565 Q545 528 645 545" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

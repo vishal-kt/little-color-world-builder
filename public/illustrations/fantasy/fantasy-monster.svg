@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A goofy smiling furry monster with little horns and polka dots">
+  <g id="color-regions">
+    <rect id="monst-bg" data-region-id="monst-bg" class="color-region" x="24" y="24" width="752" height="555" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="monst-floor" data-region-id="monst-floor" class="color-region" d="M24 570 Q400 535 776 570 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="monst-horn-left" data-region-id="monst-horn-left" class="color-region" d="M255 198 C215 135 235 88 288 118 L315 182 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="monst-horn-right" data-region-id="monst-horn-right" class="color-region" d="M545 198 C585 135 565 88 512 118 L485 182 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="monst-arm-left" data-region-id="monst-arm-left" class="color-region" cx="182" cy="418" rx="68" ry="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-28 182 418)" />
+    <ellipse id="monst-arm-right" data-region-id="monst-arm-right" class="color-region" cx="618" cy="418" rx="68" ry="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(28 618 418)" />
+    <rect id="monst-leg-left" data-region-id="monst-leg-left" class="color-region" x="285" y="565" width="76" height="120" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="monst-leg-right" data-region-id="monst-leg-right" class="color-region" x="439" y="565" width="76" height="120" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="monst-body" data-region-id="monst-body" class="color-region" d="M215 395 C215 195 585 195 585 395 C585 565 515 612 400 612 C285 612 215 565 215 395 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="monst-belly" data-region-id="monst-belly" class="color-region" cx="400" cy="488" rx="118" ry="86" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monst-spot-1" data-region-id="monst-spot-1" class="color-region" cx="278" cy="295" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monst-spot-2" data-region-id="monst-spot-2" class="color-region" cx="525" cy="305" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monst-eye-sclera" data-region-id="monst-eye-sclera" class="color-region" cx="400" cy="292" r="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="400" cy="292" r="24" fill="#222222" />
+    <circle cx="388" cy="280" r="8" fill="#FFFFFF" />
+    <path d="M325 378 Q400 422 475 378" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <polygon points="365,392 385,392 375,414" fill="#FFFFFF" stroke="#222222" stroke-width="5" />
+    <polygon points="415,392 435,392 425,414" fill="#FFFFFF" stroke="#222222" stroke-width="5" />
+  </g>
+</svg>

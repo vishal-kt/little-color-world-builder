@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A big smiling cartoon carrot with lush leafy green tops">
+  <g id="color-regions">
+    <rect id="carot-bg" data-region-id="carot-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="carot-leaf-1" data-region-id="carot-leaf-1" class="color-region" d="M365 235 C275 165 255 88 308 72 C355 62 382 145 392 225 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="carot-leaf-2" data-region-id="carot-leaf-2" class="color-region" d="M375 230 C365 112 385 52 415 58 C445 65 445 145 425 230 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="carot-leaf-3" data-region-id="carot-leaf-3" class="color-region" d="M435 235 C525 165 545 88 492 72 C445 62 418 145 408 225 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="carot-body" data-region-id="carot-body" class="color-region" d="M245 288 C245 220 555 220 555 288 C555 445 462 725 400 735 C338 725 245 445 245 288 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="carot-cheek-left" data-region-id="carot-cheek-left" class="color-region" cx="312" cy="415" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="carot-cheek-right" data-region-id="carot-cheek-right" class="color-region" cx="488" cy="415" r="26" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="348" cy="368" r="14" fill="#222222" /><circle cx="343.8" cy="363.8" r="4.48" fill="#FFFFFF" />
+    <circle cx="452" cy="368" r="14" fill="#222222" /><circle cx="447.8" cy="363.8" r="4.48" fill="#FFFFFF" />
+    <path d="M355 422 Q400 458 445 422" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M278 505 H355 M445 568 H512 M332 628 H418" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

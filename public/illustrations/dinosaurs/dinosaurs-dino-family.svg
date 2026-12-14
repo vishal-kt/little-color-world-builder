@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A big parent dinosaur and a smiling baby dinosaur together in a sunny meadow">
+  <g id="color-regions">
+    <rect id="dfam-sky" data-region-id="dfam-sky" class="color-region" x="24" y="24" width="752" height="540" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dfam-hill" data-region-id="dfam-hill" class="color-region" d="M24 555 Q400 510 776 555 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="dfam-sun" data-region-id="dfam-sun" class="color-region" cx="668" cy="125" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dfam-big-leg-1" data-region-id="dfam-big-leg-1" class="color-region" x="188" y="520" width="58" height="138" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dfam-big-leg-2" data-region-id="dfam-big-leg-2" class="color-region" x="318" y="520" width="58" height="138" rx="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dfam-big-body" data-region-id="dfam-big-body" class="color-region" cx="278" cy="470" rx="138" ry="102" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dfam-big-neck" data-region-id="dfam-big-neck" class="color-region" d="M330 412 L375 225 L435 238 L398 442 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="dfam-big-head" data-region-id="dfam-big-head" class="color-region" cx="432" cy="220" rx="68" ry="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dfam-baby-leg-1" data-region-id="dfam-baby-leg-1" class="color-region" x="538" y="565" width="38" height="92" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="dfam-baby-leg-2" data-region-id="dfam-baby-leg-2" class="color-region" x="612" y="565" width="38" height="92" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="dfam-baby-body" data-region-id="dfam-baby-body" class="color-region" cx="595" cy="535" rx="86" ry="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="dfam-baby-head" data-region-id="dfam-baby-head" class="color-region" cx="540" cy="445" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="dfam-heart" data-region-id="dfam-heart" class="color-region" d="M488 345 C470 318 430 335 446 368 L488 408 L530 368 C546 335 506 318 488 345 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="448" cy="210" r="10" fill="#222222" /><circle cx="445" cy="207" r="3.2" fill="#FFFFFF" />
+    <path d="M428 238 Q456 254 480 236" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <circle cx="525" cy="438" r="8" fill="#222222" /><circle cx="522.6" cy="435.6" r="3" fill="#FFFFFF" />
+    <path d="M514 462 Q536 476 558 462" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M140 480 Q90 480 68 445" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M682 542 Q720 540 738 515" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

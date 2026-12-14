@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful little fairy with butterfly wings holding a star wand">
+  <g id="color-regions">
+    <rect id="fairy-sky" data-region-id="fairy-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="fairy-wing-tl" data-region-id="fairy-wing-tl" class="color-region" d="M335 375 C195 225 112 295 155 405 C198 468 282 465 342 432 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fairy-wing-tr" data-region-id="fairy-wing-tr" class="color-region" d="M465 375 C605 225 688 295 645 405 C602 468 518 465 458 432 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fairy-wing-bl" data-region-id="fairy-wing-bl" class="color-region" d="M335 455 C205 468 175 588 265 608 C312 615 345 552 352 485 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fairy-wing-br" data-region-id="fairy-wing-br" class="color-region" d="M465 455 C595 468 625 588 535 608 C488 615 455 552 448 485 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="fairy-dress" data-region-id="fairy-dress" class="color-region" d="M345 375 H455 L525 612 Q400 662 275 612 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="fairy-hair" data-region-id="fairy-hair" class="color-region" cx="400" cy="245" r="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="fairy-face" data-region-id="fairy-face" class="color-region" cx="400" cy="268" r="92" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="fairy-crown" data-region-id="fairy-crown" class="color-region" points="342,162 365,112 400,148 435,112 458,162" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="fairy-wand-star" data-region-id="fairy-wand-star" class="color-region" points="655,167 670,204 710,207 680,233 689,272 655,251 621,272 630,233 600,207 640,204" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="365" cy="262" r="11" fill="#222222" /><circle cx="361.7" cy="258.7" r="3.52" fill="#FFFFFF" />
+    <circle cx="435" cy="262" r="11" fill="#222222" /><circle cx="431.7" cy="258.7" r="3.52" fill="#FFFFFF" />
+    <path d="M370 304 Q400 326 430 304" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M532 455 L635 275" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M360 632 V708 M440 632 V708" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

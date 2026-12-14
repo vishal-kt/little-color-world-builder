@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A smiling cartoon astronaut waving while floating in outer space">
+  <g id="color-regions">
+    <rect id="astro-space" data-region-id="astro-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="astro-star-1" data-region-id="astro-star-1" class="color-region" points="135,97 148,127 181,130 156,152 163,184 135,167 107,184 114,152 89,130 122,127" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="astro-planet" data-region-id="astro-planet" class="color-region" cx="660" cy="155" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="astro-backpack" data-region-id="astro-backpack" class="color-region" x="260" y="355" width="280" height="195" rx="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="astro-arm-left" data-region-id="astro-arm-left" class="color-region" x="175" y="368" width="125" height="64" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-28 237 400)" />
+    <rect id="astro-arm-right" data-region-id="astro-arm-right" class="color-region" x="500" y="368" width="125" height="64" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(28 562 400)" />
+    <rect id="astro-leg-left" data-region-id="astro-leg-left" class="color-region" x="288" y="555" width="86" height="148" rx="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="astro-leg-right" data-region-id="astro-leg-right" class="color-region" x="426" y="555" width="86" height="148" rx="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="astro-suit" data-region-id="astro-suit" class="color-region" x="280" y="362" width="240" height="220" rx="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="astro-chest-panel" data-region-id="astro-chest-panel" class="color-region" x="340" y="425" width="120" height="82" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="astro-helmet" data-region-id="astro-helmet" class="color-region" cx="400" cy="245" r="128" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="astro-visor" data-region-id="astro-visor" class="color-region" cx="400" cy="250" rx="92" ry="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="365" cy="245" r="11" fill="#222222" /><circle cx="361.7" cy="241.7" r="3.52" fill="#FFFFFF" />
+    <circle cx="435" cy="245" r="11" fill="#222222" /><circle cx="431.7" cy="241.7" r="3.52" fill="#FFFFFF" />
+    <path d="M372 282 Q400 304 428 282" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <circle cx="368" cy="465" r="10" fill="#222222" />
+    <circle cx="400" cy="465" r="10" fill="#222222" />
+    <circle cx="432" cy="465" r="10" fill="#222222" />
+  </g>
+</svg>

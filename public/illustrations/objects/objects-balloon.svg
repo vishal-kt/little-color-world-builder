@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful bunch of three floating party balloons with ribbons">
+  <g id="color-regions">
+    <rect id="bal-sky" data-region-id="bal-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bal-left" data-region-id="bal-left" class="color-region" cx="235" cy="335" rx="118" ry="148" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-14 235 335)" />
+    <ellipse id="bal-right" data-region-id="bal-right" class="color-region" cx="565" cy="335" rx="118" ry="148" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(14 565 335)" />
+    <ellipse id="bal-center" data-region-id="bal-center" class="color-region" cx="400" cy="245" rx="132" ry="165" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="bal-star-patch" data-region-id="bal-star-patch" class="color-region" points="400,183 416,222 459,226 427,254 436,295 400,273 364,295 373,254 341,226 384,222" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bal-dot-left" data-region-id="bal-dot-left" class="color-region" cx="225" cy="325" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bal-dot-right" data-region-id="bal-dot-right" class="color-region" cx="575" cy="325" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bal-ribbon-bow" data-region-id="bal-ribbon-bow" class="color-region" d="M355 615 L445 615 L425 675 L375 675 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M255 480 C275 555 345 595 395 615 M400 410 V615 M545 480 C525 555 455 595 405 615" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M385 675 C365 715 345 735 325 752 M415 675 C435 715 455 735 475 752" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A yummy frosted birthday cupcake with a candle and sprinkles">
+  <g id="color-regions">
+    <rect id="cup-bg" data-region-id="cup-bg" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="cup-flame" data-region-id="cup-flame" class="color-region" d="M400 68 C432 108 432 152 400 168 C368 152 368 108 400 68 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="cup-candle" data-region-id="cup-candle" class="color-region" x="378" y="168" width="44" height="112" rx="10" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="cup-frosting" data-region-id="cup-frosting" class="color-region" d="M175 455 C145 365 225 322 258 318 C258 242 342 222 400 245 C458 222 542 242 542 318 C575 322 655 365 625 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cup-wrapper" data-region-id="cup-wrapper" class="color-region" d="M198 455 H602 L545 712 H255 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="cup-sprinkle-1" data-region-id="cup-sprinkle-1" class="color-region" cx="288" cy="385" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cup-sprinkle-2" data-region-id="cup-sprinkle-2" class="color-region" cx="400" cy="345" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cup-sprinkle-3" data-region-id="cup-sprinkle-3" class="color-region" cx="512" cy="385" r="22" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M285 455 L312 712 M400 455 V712 M515 455 L488 712" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

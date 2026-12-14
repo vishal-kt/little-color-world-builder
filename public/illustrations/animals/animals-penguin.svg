@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cute cartoon penguin wearing a cozy scarf on snowy ice">
+  <g id="color-regions">
+    <rect id="penguin-sky" data-region-id="penguin-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="penguin-ice" data-region-id="penguin-ice" class="color-region" d="M24 565 Q400 525 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="penguin-left-wing" data-region-id="penguin-left-wing" class="color-region" cx="224" cy="455" rx="58" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 224 455)" />
+    <ellipse id="penguin-right-wing" data-region-id="penguin-right-wing" class="color-region" cx="576" cy="455" rx="58" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 576 455)" />
+    <ellipse id="penguin-body" data-region-id="penguin-body" class="color-region" cx="400" cy="465" rx="165" ry="195" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="penguin-belly" data-region-id="penguin-belly" class="color-region" cx="400" cy="495" rx="112" ry="142" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="penguin-head" data-region-id="penguin-head" class="color-region" cx="400" cy="245" r="122" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="penguin-beak" data-region-id="penguin-beak" class="color-region" points="360,262 440,262 400,316" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="penguin-scarf" data-region-id="penguin-scarf" class="color-region" x="284" y="336" width="232" height="44" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="penguin-scarf-tail" data-region-id="penguin-scarf-tail" class="color-region" x="442" y="376" width="52" height="108" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="penguin-left-foot" data-region-id="penguin-left-foot" class="color-region" cx="325" cy="654" rx="64" ry="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="penguin-right-foot" data-region-id="penguin-right-foot" class="color-region" cx="475" cy="654" rx="64" ry="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="penguin-snowball" data-region-id="penguin-snowball" class="color-region" cx="142" cy="640" r="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="352" cy="232" r="13" fill="#222222" /><circle cx="348.1" cy="228.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="448" cy="232" r="13" fill="#222222" /><circle cx="444.1" cy="228.1" r="4.16" fill="#FFFFFF" />
+    <path d="M454 484 V506 M478 484 V506" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M130 130 L150 150 M150 130 L130 150 M650 150 L670 170 M670 150 L650 170" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

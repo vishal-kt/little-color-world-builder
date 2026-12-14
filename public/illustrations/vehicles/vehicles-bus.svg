@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cheerful cartoon bus with big windows driving down the street">
+  <g id="color-regions">
+    <rect id="bus-sky" data-region-id="bus-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-road" data-region-id="bus-road" class="color-region" x="24" y="570" width="752" height="206" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-body" data-region-id="bus-body" class="color-region" x="95" y="250" width="610" height="305" rx="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-stripe" data-region-id="bus-stripe" class="color-region" x="95" y="435" width="610" height="42" rx="8" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-win-1" data-region-id="bus-win-1" class="color-region" x="140" y="295" width="110" height="108" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-win-2" data-region-id="bus-win-2" class="color-region" x="278" y="295" width="110" height="108" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-win-3" data-region-id="bus-win-3" class="color-region" x="416" y="295" width="110" height="108" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="bus-win-front" data-region-id="bus-win-front" class="color-region" x="554" y="295" width="115" height="108" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bus-wheel-left" data-region-id="bus-wheel-left" class="color-region" cx="235" cy="560" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bus-wheel-right" data-region-id="bus-wheel-right" class="color-region" cx="565" cy="560" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bus-light" data-region-id="bus-light" class="color-region" cx="688" cy="495" r="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="235" cy="560" r="24" fill="#222222" />
+    <circle cx="565" cy="560" r="24" fill="#222222" />
+    <path d="M120 675 H260 M360 675 H500 M600 675 H720" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M330 220 H470" fill="none" stroke="#222222" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

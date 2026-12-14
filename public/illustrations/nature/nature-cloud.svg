@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A fluffy smiling cloud with big falling raindrops and peeking sun">
+  <g id="color-regions">
+    <rect id="cld-sky" data-region-id="cld-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="cld-sun" data-region-id="cld-sun" class="color-region" cx="595" cy="195" r="105" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="cld-cloud" data-region-id="cld-cloud" class="color-region" d="M175 445 C105 445 68 388 82 325 C95 268 145 235 202 238 C235 165 322 125 408 148 C482 168 532 225 542 292 C608 298 655 348 648 408 C642 435 612 445 575 445 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cld-drop-1" data-region-id="cld-drop-1" class="color-region" d="M215 515 C255 575 262 635 215 648 C168 635 175 575 215 515 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cld-drop-2" data-region-id="cld-drop-2" class="color-region" d="M345 545 C385 605 392 665 345 678 C298 665 305 605 345 545 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cld-drop-3" data-region-id="cld-drop-3" class="color-region" d="M475 515 C515 575 522 635 475 648 C428 635 435 575 475 515 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="cld-drop-4" data-region-id="cld-drop-4" class="color-region" d="M585 555 C625 615 632 675 585 688 C538 675 545 615 585 555 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="305" cy="315" r="15" fill="#222222" /><circle cx="300.5" cy="310.5" r="4.8" fill="#FFFFFF" />
+    <circle cx="425" cy="315" r="15" fill="#222222" /><circle cx="420.5" cy="310.5" r="4.8" fill="#FFFFFF" />
+    <path d="M318 372 Q365 408 412 372" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" />
+  </g>
+</svg>

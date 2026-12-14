@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly fire truck with a ladder, siren light, and big wheels">
+  <g id="color-regions">
+    <rect id="fire-sky" data-region-id="fire-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="fire-road" data-region-id="fire-road" class="color-region" x="24" y="570" width="752" height="206" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="fire-ladder" data-region-id="fire-ladder" class="color-region" x="120" y="232" width="385" height="52" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="fire-siren" data-region-id="fire-siren" class="color-region" x="562" y="236" width="56" height="46" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="fire-body" data-region-id="fire-body" class="color-region" x="105" y="290" width="395" height="265" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="fire-cab" data-region-id="fire-cab" class="color-region" d="M500 282 H648 Q695 282 702 332 L715 555 H500 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="fire-window" data-region-id="fire-window" class="color-region" x="535" y="322" width="128" height="105" rx="16" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="fire-panel" data-region-id="fire-panel" class="color-region" x="155" y="345" width="295" height="125" rx="18" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="fire-wheel-left" data-region-id="fire-wheel-left" class="color-region" cx="235" cy="560" r="72" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="fire-wheel-right" data-region-id="fire-wheel-right" class="color-region" cx="595" cy="560" r="72" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M165 232 V284 M225 232 V284 M285 232 V284 M345 232 V284 M405 232 V284 M465 232 V284" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="235" cy="560" r="24" fill="#222222" />
+    <circle cx="595" cy="560" r="24" fill="#222222" />
+    <path d="M590 212 V192 M550 220 L535 204 M630 220 L645 204" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

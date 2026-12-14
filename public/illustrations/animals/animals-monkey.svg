@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A playful cartoon monkey with a curly tail and banana">
+  <g id="color-regions">
+    <rect id="monkey-sky" data-region-id="monkey-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="monkey-ground" data-region-id="monkey-ground" class="color-region" d="M24 565 Q400 520 776 565 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="monkey-tail" data-region-id="monkey-tail" class="color-region" d="M515 545 C610 555 685 480 660 400 C642 342 574 342 562 390 C554 422 586 440 606 420 C618 408 614 388 602 388 C625 398 632 455 590 486 C562 508 530 510 505 502 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="monkey-body" data-region-id="monkey-body" class="color-region" cx="400" cy="505" rx="122" ry="136" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="monkey-belly" data-region-id="monkey-belly" class="color-region" cx="400" cy="520" rx="74" ry="88" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="monkey-left-arm" data-region-id="monkey-left-arm" class="color-region" cx="265" cy="455" rx="68" ry="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-28 265 455)" />
+    <ellipse id="monkey-right-arm" data-region-id="monkey-right-arm" class="color-region" cx="535" cy="455" rx="68" ry="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(28 535 455)" />
+    <ellipse id="monkey-left-foot" data-region-id="monkey-left-foot" class="color-region" cx="330" cy="646" rx="54" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="monkey-right-foot" data-region-id="monkey-right-foot" class="color-region" cx="470" cy="646" rx="54" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monkey-left-ear" data-region-id="monkey-left-ear" class="color-region" cx="252" cy="260" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monkey-right-ear" data-region-id="monkey-right-ear" class="color-region" cx="548" cy="260" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="monkey-head" data-region-id="monkey-head" class="color-region" cx="400" cy="268" r="128" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="monkey-face" data-region-id="monkey-face" class="color-region" cx="400" cy="305" rx="92" ry="74" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="monkey-banana" data-region-id="monkey-banana" class="color-region" d="M105 460 C115 370 185 320 245 340 C205 375 182 430 185 485 C148 492 115 482 105 460 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="354" cy="260" r="12" fill="#222222" /><circle cx="350.4" cy="256.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="446" cy="260" r="12" fill="#222222" /><circle cx="442.4" cy="256.4" r="3.84" fill="#FFFFFF" />
+    <circle cx="386" cy="294" r="5" fill="#222222" />
+    <circle cx="414" cy="294" r="5" fill="#222222" />
+    <path d="M356 326 Q400 360 444 326" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M385 142 Q400 112 425 135" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A happy flying pterodactyl gliding across a cloudy sky">
+  <g id="color-regions">
+    <rect id="ptero-sky" data-region-id="ptero-sky" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="ptero-sun" data-region-id="ptero-sun" class="color-region" cx="655" cy="130" r="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="ptero-cloud-left" data-region-id="ptero-cloud-left" class="color-region" d="M95 660 C72 660 56 644 56 624 C56 604 72 588 92 588 C102 565 128 550 156 550 C188 550 214 572 218 600 C236 604 250 618 250 636 C250 652 236 660 218 660 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ptero-cloud-right" data-region-id="ptero-cloud-right" class="color-region" d="M545 690 C522 690 506 674 506 654 C506 634 522 618 542 618 C552 595 578 580 606 580 C638 580 664 602 668 630 C686 634 700 648 700 666 C700 682 686 690 668 690 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ptero-left-wing" data-region-id="ptero-left-wing" class="color-region" d="M345 385 C235 230 120 205 62 275 C115 350 185 435 335 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="ptero-right-wing" data-region-id="ptero-right-wing" class="color-region" d="M455 385 C565 230 680 205 738 275 C685 350 615 435 465 452 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="ptero-body" data-region-id="ptero-body" class="color-region" cx="400" cy="445" rx="78" ry="108" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="ptero-crest" data-region-id="ptero-crest" class="color-region" points="340,262 235,195 365,328" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="ptero-head" data-region-id="ptero-head" class="color-region" cx="400" cy="315" r="72" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="ptero-beak" data-region-id="ptero-beak" class="color-region" points="452,292 615,328 452,362" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="416" cy="302" r="11" fill="#222222" /><circle cx="412.7" cy="298.7" r="3.52" fill="#FFFFFF" />
+    <path d="M468 336 Q512 348 558 334" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <path d="M372 548 L362 590 M428 548 L438 590" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

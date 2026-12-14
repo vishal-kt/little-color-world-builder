@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A giant three-toed dinosaur footprint surrounded by rocks and plants">
+  <g id="color-regions">
+    <rect id="foot-ground" data-region-id="foot-ground" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="foot-toe-left" data-region-id="foot-toe-left" class="color-region" cx="225" cy="225" rx="68" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 225 225)" />
+    <ellipse id="foot-toe-middle" data-region-id="foot-toe-middle" class="color-region" cx="400" cy="185" rx="74" ry="128" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="foot-toe-right" data-region-id="foot-toe-right" class="color-region" cx="575" cy="225" rx="68" ry="118" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 575 225)" />
+    <path id="foot-pad" data-region-id="foot-pad" class="color-region" d="M235 405 C210 535 268 670 400 670 C532 670 590 535 565 405 C525 352 275 352 235 405 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="foot-inner-pad" data-region-id="foot-inner-pad" class="color-region" cx="400" cy="520" rx="96" ry="86" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="foot-pebble-1" data-region-id="foot-pebble-1" class="color-region" cx="125" cy="625" r="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="foot-pebble-2" data-region-id="foot-pebble-2" class="color-region" cx="675" cy="605" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="foot-leaf-1" data-region-id="foot-leaf-1" class="color-region" cx="112" cy="435" rx="52" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-35 112 435)" />
+    <ellipse id="foot-leaf-2" data-region-id="foot-leaf-2" class="color-region" cx="688" cy="420" rx="52" ry="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(35 688 420)" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M160 120 L185 155 M400 62 V102 M640 120 L615 155" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M320 515 Q400 555 480 515" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

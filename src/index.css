@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, "Hiragino Maru Gothic ProN", Quicksand, sans-serif;
+  --font-sans: "Nunito", ui-rounded, system-ui, -apple-system, sans-serif;
+
+  /* Brand & Preschool Pastel Surface Tokens */
+  --color-paper: #FAFBFD;
+  --color-paper-warm: #FFFDF8;
+  --color-sky-soft: #EBF7FF;
+  --color-butter-soft: #FFF8DC;
+  --color-mint-soft: #E9FAF0;
+  --color-peach-soft: #FFF0E6;
+  --color-lavender-soft: #F3EEFF;
+  --color-pink-soft: #FFEBF3;
+
+  /* High-Contrast Action Accents */
+  --color-brand: #0284C7;
+  --color-brand-hover: #0369A1;
+  --color-sun: #F59E0B;
+  --color-coral: #F43F5E;
+  --color-leaf: #16A34A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: #1E293B;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  /* Accessible focus ring across all interactive elements */
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 3px solid #0284C7;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom utility classes for preschool coloring canvas & horizontal trays */
+.coloring-surface {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.color-region {
+  cursor: pointer;
+  transition: fill 120ms ease-out, filter 120ms ease-out;
+  paint-order: fill stroke;
+}
+
+.color-region:hover {
+  filter: brightness(0.97);
+}
+
+.color-region:focus-visible {
+  outline: none;
+  filter: drop-shadow(0 0 6px rgba(2, 132, 199, 0.75));
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

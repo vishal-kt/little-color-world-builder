@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A happy cartoon duck swimming in a sparkling farm pond">
+  <g id="color-regions">
+    <rect id="duck-sky" data-region-id="duck-sky" class="color-region" x="24" y="24" width="752" height="520" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="duck-sun" data-region-id="duck-sun" class="color-region" cx="655" cy="130" r="58" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="duck-pond" data-region-id="duck-pond" class="color-region" d="M24 535 Q200 500 400 535 T776 535 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="duck-body" data-region-id="duck-body" class="color-region" d="M205 468 C205 352 465 342 545 438 C595 432 645 398 665 380 C658 498 582 572 415 572 C265 572 205 532 205 468 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="duck-head" data-region-id="duck-head" class="color-region" cx="295" cy="282" r="96" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="duck-bill" data-region-id="duck-bill" class="color-region" d="M205 288 C135 285 112 325 148 348 C182 365 220 348 228 328 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="duck-wing" data-region-id="duck-wing" class="color-region" cx="415" cy="478" rx="112" ry="64" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="duck-lilypad" data-region-id="duck-lilypad" class="color-region" cx="625" cy="650" rx="92" ry="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="duck-lily-flower" data-region-id="duck-lily-flower" class="color-region" cx="625" cy="622" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="272" cy="268" r="12" fill="#222222" /><circle cx="268.4" cy="264.4" r="3.84" fill="#FFFFFF" />
+    <path d="M105 645 Q195 620 285 645 T465 645" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M285 188 Q298 152 325 178" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

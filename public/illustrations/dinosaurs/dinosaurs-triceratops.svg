@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A cute cartoon triceratops dinosaur with three horns and a scalloped frill">
+  <g id="color-regions">
+    <rect id="tric-sky" data-region-id="tric-sky" class="color-region" x="24" y="24" width="752" height="545" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tric-ground" data-region-id="tric-ground" class="color-region" d="M24 560 Q400 520 776 560 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="tric-tail" data-region-id="tric-tail" class="color-region" d="M218 465 C140 475 95 450 72 415 C112 428 165 425 225 408 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="tric-leg-1" data-region-id="tric-leg-1" class="color-region" x="228" y="508" width="66" height="142" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="tric-leg-2" data-region-id="tric-leg-2" class="color-region" x="318" y="520" width="66" height="134" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="tric-leg-3" data-region-id="tric-leg-3" class="color-region" x="442" y="512" width="66" height="140" rx="24" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="tric-body" data-region-id="tric-body" class="color-region" cx="360" cy="455" rx="165" ry="112" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tric-spot-1" data-region-id="tric-spot-1" class="color-region" cx="290" cy="445" r="32" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="tric-spot-2" data-region-id="tric-spot-2" class="color-region" cx="385" cy="425" r="36" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="tric-frill" data-region-id="tric-frill" class="color-region" d="M455 268 C475 188 575 188 605 265 C632 332 585 415 510 412 C455 410 438 340 455 268 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="tric-head" data-region-id="tric-head" class="color-region" cx="585" cy="392" rx="108" ry="84" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="tric-horn-top" data-region-id="tric-horn-top" class="color-region" points="605,318 698,255 645,350" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="tric-horn-nose" data-region-id="tric-horn-nose" class="color-region" points="670,382 730,348 688,412" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="585" cy="372" r="12" fill="#222222" /><circle cx="581.4" cy="368.4" r="3.84" fill="#FFFFFF" />
+    <path d="M585 428 Q628 450 668 425" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" />
+    <circle cx="492" cy="265" r="9" fill="#222222" />
+    <circle cx="535" cy="242" r="9" fill="#222222" />
+    <circle cx="575" cy="265" r="9" fill="#222222" />
+  </g>
+</svg>

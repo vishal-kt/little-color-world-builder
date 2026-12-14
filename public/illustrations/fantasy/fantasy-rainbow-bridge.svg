@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A colorful arched rainbow bridge connecting two fluffy clouds over a sparkling river">
+  <g id="color-regions">
+    <rect id="rbridge-sky" data-region-id="rbridge-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="rbridge-water" data-region-id="rbridge-water" class="color-region" d="M24 575 Q400 545 776 575 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-arc-1" data-region-id="rbridge-arc-1" class="color-region" d="M115 565 A285 285 0 0 1 685 565 L630 565 A230 230 0 0 0 170 565 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-arc-2" data-region-id="rbridge-arc-2" class="color-region" d="M170 565 A230 230 0 0 1 630 565 L575 565 A175 175 0 0 0 225 565 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-arc-3" data-region-id="rbridge-arc-3" class="color-region" d="M225 565 A175 175 0 0 1 575 565 L520 565 A120 120 0 0 0 280 565 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-arc-4" data-region-id="rbridge-arc-4" class="color-region" d="M280 565 A120 120 0 0 1 520 565 L465 565 A65 65 0 0 0 335 565 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-cloud-left" data-region-id="rbridge-cloud-left" class="color-region" d="M82 615 C55 615 38 595 38 570 C38 548 55 530 78 528 C88 502 115 485 148 485 C182 485 212 508 218 538 C238 542 252 558 252 578 C252 598 236 615 212 615 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="rbridge-cloud-right" data-region-id="rbridge-cloud-right" class="color-region" d="M588 615 C562 615 545 595 545 570 C545 548 562 530 585 528 C595 502 622 485 655 485 C688 485 718 508 725 538 C745 542 758 558 758 578 C758 598 742 615 718 615 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <polygon id="rbridge-star-1" data-region-id="rbridge-star-1" class="color-region" points="165,113 179,146 214,149 188,172 196,207 165,189 134,207 142,172 116,149 151,146" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="rbridge-star-2" data-region-id="rbridge-star-2" class="color-region" points="645,113 659,146 694,149 668,172 676,207 645,189 614,207 622,172 596,149 631,146" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M185 675 Q295 650 400 675 T615 675" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

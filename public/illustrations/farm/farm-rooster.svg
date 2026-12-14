@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A proud cartoon rooster crowing at sunrise on a wooden fence">
+  <g id="color-regions">
+    <rect id="roost-sky" data-region-id="roost-sky" class="color-region" x="24" y="24" width="752" height="550" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="roost-sun" data-region-id="roost-sun" class="color-region" cx="142" cy="145" r="68" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <rect id="roost-fence" data-region-id="roost-fence" class="color-region" x="24" y="575" width="752" height="201" rx="20" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="roost-comb" data-region-id="roost-comb" class="color-region" d="M252 178 C242 115 292 108 308 152 C328 102 385 122 368 178 C402 145 425 185 385 218 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="roost-tail-1" data-region-id="roost-tail-1" class="color-region" d="M515 395 C612 245 712 285 688 395 C645 365 592 385 552 442 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="roost-tail-2" data-region-id="roost-tail-2" class="color-region" d="M535 445 C638 355 725 415 682 512 C632 475 585 478 545 505 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse id="roost-body" data-region-id="roost-body" class="color-region" cx="420" cy="442" rx="152" ry="122" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="roost-head" data-region-id="roost-head" class="color-region" cx="312" cy="265" r="82" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="roost-beak" data-region-id="roost-beak" class="color-region" points="232,258 165,288 235,308" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="roost-wattle" data-region-id="roost-wattle" class="color-region" cx="242" cy="335" rx="24" ry="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="roost-wing" data-region-id="roost-wing" class="color-region" cx="425" cy="452" rx="92" ry="62" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="288" cy="252" r="11" fill="#222222" /><circle cx="284.7" cy="248.7" r="3.52" fill="#FFFFFF" />
+    <path d="M378 560 V625 M465 560 V625" fill="none" stroke="#222222" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M160 575 V776 M320 575 V776 M480 575 V776 M640 575 V776" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

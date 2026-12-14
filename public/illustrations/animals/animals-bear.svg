@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly teddy-like brown bear holding a honey pot">
+  <g id="color-regions">
+    <rect id="bear-sky" data-region-id="bear-sky" class="color-region" x="24" y="24" width="752" height="545" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bear-hill" data-region-id="bear-hill" class="color-region" d="M24 560 Q400 515 776 560 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="bear-left-ear" data-region-id="bear-left-ear" class="color-region" cx="274" cy="170" r="54" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bear-right-ear" data-region-id="bear-right-ear" class="color-region" cx="526" cy="170" r="54" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bear-body" data-region-id="bear-body" class="color-region" cx="400" cy="515" rx="162" ry="152" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bear-belly" data-region-id="bear-belly" class="color-region" cx="400" cy="530" rx="96" ry="102" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bear-left-arm" data-region-id="bear-left-arm" class="color-region" cx="248" cy="468" rx="56" ry="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(24 248 468)" />
+    <ellipse id="bear-right-arm" data-region-id="bear-right-arm" class="color-region" cx="552" cy="468" rx="56" ry="76" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" transform="rotate(-24 552 468)" />
+    <ellipse id="bear-left-foot" data-region-id="bear-left-foot" class="color-region" cx="302" cy="656" rx="66" ry="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bear-right-foot" data-region-id="bear-right-foot" class="color-region" cx="498" cy="656" rx="66" ry="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="bear-head" data-region-id="bear-head" class="color-region" cx="400" cy="275" r="134" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <ellipse id="bear-snout" data-region-id="bear-snout" class="color-region" cx="400" cy="320" rx="62" ry="46" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="bear-honey-pot" data-region-id="bear-honey-pot" class="color-region" d="M570 530 H690 C725 570 725 650 688 688 H572 C535 650 535 570 570 530 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect id="bear-honey-rim" data-region-id="bear-honey-rim" class="color-region" x="556" y="502" width="148" height="34" rx="14" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="348" cy="255" r="13" fill="#222222" /><circle cx="344.1" cy="251.1" r="4.16" fill="#FFFFFF" />
+    <circle cx="452" cy="255" r="13" fill="#222222" /><circle cx="448.1" cy="251.1" r="4.16" fill="#FFFFFF" />
+    <ellipse cx="400" cy="300" rx="22" ry="15" fill="#222222" />
+    <path d="M400 315 V336 M372 338 Q400 362 428 338" fill="none" stroke="#222222" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="302" cy="656" r="14" fill="#222222" />
+    <circle cx="498" cy="656" r="14" fill="#222222" />
+    <path d="M588 575 Q630 600 672 575" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

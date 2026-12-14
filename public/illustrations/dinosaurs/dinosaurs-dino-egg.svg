@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A large spotted dinosaur egg resting in a cozy fern nest">
+  <g id="color-regions">
+    <rect id="egg-sky" data-region-id="egg-sky" class="color-region" x="24" y="24" width="752" height="560" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="egg-ground" data-region-id="egg-ground" class="color-region" d="M24 575 Q400 535 776 575 V752 Q776 776 752 776 H48 Q24 776 24 752 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="egg-fern-left" data-region-id="egg-fern-left" class="color-region" d="M82 615 C92 490 175 435 268 495 C232 565 162 615 82 615 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="egg-fern-right" data-region-id="egg-fern-right" class="color-region" d="M718 615 C708 490 625 435 532 495 C568 565 638 615 718 615 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="egg-nest" data-region-id="egg-nest" class="color-region" d="M165 595 Q400 540 635 595 C625 695 530 735 400 735 C270 735 175 695 165 595 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="egg-shell" data-region-id="egg-shell" class="color-region" d="M400 120 C525 120 588 300 578 465 C570 578 498 635 400 635 C302 635 230 578 222 465 C212 300 275 120 400 120 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="egg-spot-1" data-region-id="egg-spot-1" class="color-region" cx="350" cy="265" r="44" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="egg-spot-2" data-region-id="egg-spot-2" class="color-region" cx="468" cy="328" r="52" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="egg-spot-3" data-region-id="egg-spot-3" class="color-region" cx="318" cy="435" r="48" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="egg-spot-4" data-region-id="egg-spot-4" class="color-region" cx="442" cy="515" r="42" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <path d="M255 375 L302 400 L345 362 L396 402 L442 365 L490 402 L548 370" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M225 650 Q400 688 575 650 M265 692 Q400 720 535 692" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

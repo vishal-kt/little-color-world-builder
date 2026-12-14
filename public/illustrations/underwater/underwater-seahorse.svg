@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A friendly cartoon seahorse with a curled tail swimming near bubbles">
+  <g id="color-regions">
+    <rect id="sea-water" data-region-id="sea-water" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <path id="sea-crest" data-region-id="sea-crest" class="color-region" d="M322 145 C262 175 248 255 288 308 L345 275 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="sea-back-fin" data-region-id="sea-back-fin" class="color-region" d="M252 385 C175 375 162 465 232 495 L292 455 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="sea-body" data-region-id="sea-body" class="color-region" d="M375 142 C462 142 505 215 478 292 C522 365 512 495 438 552 C405 578 388 618 418 652 C448 682 495 662 495 628 C495 602 472 592 456 608 C472 562 548 580 545 642 C540 715 445 745 382 702 C315 655 318 552 342 498 C295 452 292 360 338 308 C302 252 315 142 375 142 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="sea-snout" data-region-id="sea-snout" class="color-region" d="M472 228 L595 238 Q618 258 592 280 L472 278 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <path id="sea-belly" data-region-id="sea-belly" class="color-region" d="M442 335 C495 382 488 475 432 522 C412 465 415 392 442 335 Z" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+    <circle id="sea-bubble-1" data-region-id="sea-bubble-1" class="color-region" cx="645" cy="165" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sea-bubble-2" data-region-id="sea-bubble-2" class="color-region" cx="662" cy="345" r="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="sea-bubble-3" data-region-id="sea-bubble-3" class="color-region" cx="155" cy="625" r="38" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="420" cy="222" r="13" fill="#222222" /><circle cx="416.1" cy="218.1" r="4.16" fill="#FFFFFF" />
+    <path d="M425 385 H472 M425 432 H472 M422 478 H460" fill="none" stroke="#222222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

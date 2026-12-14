@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="A big smiling star surrounded by happy little stars and clouds">
+  <g id="color-regions">
+    <rect id="stars-space" data-region-id="stars-space" class="color-region" x="24" y="24" width="752" height="752" rx="28" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stars-big" data-region-id="stars-big" class="color-region" points="400,160 463,298 614,315 503,418 532,567 400,493 268,567 297,418 186,315 337,298" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stars-tl" data-region-id="stars-tl" class="color-region" points="155,77 180,131 239,138 195,178 207,236 155,207 103,236 115,178 71,138 130,131" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stars-tr" data-region-id="stars-tr" class="color-region" points="645,77 670,131 729,138 685,178 697,236 645,207 593,236 605,178 561,138 620,131" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stars-bl" data-region-id="stars-bl" class="color-region" points="165,537 190,591 249,598 205,638 217,696 165,667 113,696 125,638 81,598 140,591" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <polygon id="stars-br" data-region-id="stars-br" class="color-region" points="635,537 660,591 719,598 675,638 687,696 635,667 583,696 595,638 551,598 610,591" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="stars-orb-1" data-region-id="stars-orb-1" class="color-region" cx="400" cy="108" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+    <circle id="stars-orb-2" data-region-id="stars-orb-2" class="color-region" cx="400" cy="682" r="34" fill="#FFFFFF" stroke="#222222" stroke-width="8" stroke-linejoin="round" />
+  </g>
+  <g id="details" pointer-events="none">
+    <circle cx="352" cy="365" r="15" fill="#222222" /><circle cx="347.5" cy="360.5" r="4.8" fill="#FFFFFF" />
+    <circle cx="448" cy="365" r="15" fill="#222222" /><circle cx="443.5" cy="360.5" r="4.8" fill="#FFFFFF" />
+    <path d="M352 425 Q400 465 448 425" fill="none" stroke="#222222" stroke-width="8" stroke-linecap="round" />
+  </g>
+</svg>
